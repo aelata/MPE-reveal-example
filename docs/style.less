@@ -1,0 +1,117 @@
+// style.less
+//   create a symbolic link or a copy of this file in the .crossnote directory
+
+// (c) 2026 aelata
+// This code is licensed under the MIT No Attribution license (MIT-0).
+// https://opensource.org/license/mit-0
+
+.reveal {
+  font-size: 32px;
+
+  .f1 { font-size: 2.0em; font-weight: bold; }
+  .f2 { font-size: 1.5em; font-weight: bold; }
+  .f3 { font-size: 1.2em; font-weight: bold; }
+  .f4 { font-size: 1.2em; font-weight: bold; }
+  .f5 { font-size: 1.0em; font-weight: normal; }
+  .f6 { font-size: 0.8em; font-weight: normal; }
+
+  h1 { .f1 }
+  h2 { .f2 }
+  h3 { .f3 }
+  h4 { .f4 }
+  h5 { .f5 }
+  h6 { .f6 }
+
+  table { font-size: 0.9em; }
+  code { font-size: 0.9em; }
+  .katex-html { font-size: 0.9em; }
+  .katex-display { font-size: 1.2em; }
+
+  .n { font-weight: normal; } // 400
+  .b { font-weight: bold; } // 700
+
+  .red { color: darkred; }
+  .green { color: darkgreen; }
+  .blue { color: darkblue; }
+  .gray { color: gray; }
+  .black { color: black; }
+
+  .l { text-align: left; }
+  .c { text-align: center; }
+  .r { text-align: right; }
+  .cl { text-align: left; width: fit-content; margin: auto; }
+  .rl { text-align: left; width: fit-content; margin-left: auto; }
+
+  .H { margin-bottom: 1lh; }
+  .h { margin-bottom: 0.5lh; }
+  .q { margin-bottom: 0.25lh; }
+
+  .l0 { margin-left:  0%!important; }     // 0 / 12
+  .l1 { margin-left:  8.333%!important; } // 1 / 12
+  .l2 { margin-left: 16.667%!important; } // 2 / 12
+  .l3 { margin-left: 25%!important; }     // 3 / 12
+  .l4 { margin-left: 33.333%!important; } // 4 / 12
+  .l5 { margin-left: 41.667%!important; } // 5 / 12
+  .l6 { margin-left: 50%!important; }     // 6 / 12
+
+  .L { display: block; margin-right: auto; }
+  .C { display: block; margin: auto; }
+  .R { display: block; margin-left: auto; }
+
+  .T { display: inline-block; margin-top: 0; vertical-align: top; }
+  .M { display: inline-block; margin-top: 0; margin-bottom: 0; vertical-align: middle; }
+  .B { display: inline-block; margin-bottom: 0; vertical-align: bottom; }
+
+  .b0 { margin-bottom: 0;}
+
+  h1 { translate: 0% 25%; }
+  h2 {
+    padding-bottom: 0.3em;
+    line-height: 1.2;
+    border-color: gray;
+    border-bottom-width: 2px;
+    border-bottom-style: solid;
+    margin-bottom: 0.5em;
+  }
+  .slides section {
+    h1, h2, h3, h4, h5, h6 { text-transform: none; }
+  }
+
+  .slide pre {
+    padding: 0;
+    border-width: 0;
+    box-shadow: none;;
+  }
+  .slide > pre {
+    max-height: 360px;
+    margin: auto;
+    margin-bottom: 0.5lh;
+  }
+  .slide pre code {
+    text-shadow: none;
+    white-space: pre-wrap;
+    font-size: 1.0em;
+  }
+
+  .columns { display: flex; }
+
+  .hide { display: none; } // for code chunks
+
+  /* for left aligned slides */
+  h1, h2, h3, h5, h6 { text-align: left;  }
+  h4 { text-align: center; }
+  section {
+    > p {
+      margin-left: 1em;
+      text-align: left;
+    }
+    > ul, > ol, > dl {
+      display: block;
+      margin-left: 1em;
+      text-align: left;
+      li { margin-bottom:0.5rem; }
+    }
+  }
+  .columns { text-align: left; }
+}
+

@@ -1,0 +1,5 @@
+/*.md
+/docs/**/*.html
+/docs/ja/*.svg
+!/docs/ja/bg.svg
+/README.txt
