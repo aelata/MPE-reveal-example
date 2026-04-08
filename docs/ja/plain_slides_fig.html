@@ -1,0 +1,527 @@
+<!DOCTYPE html><html><head>
+      <title>plain_slides_fig</title>
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      
+      <style>
+      /*!
+* reveal.js 4.5.0
+* https://revealjs.com
+* MIT licensed
+*
+* Copyright (C) 2011-2023 Hakim El Hattab, https://hakim.se
+*/
+.reveal .r-stretch,.reveal .stretch{max-width:none;max-height:none}.reveal pre.r-stretch code,.reveal pre.stretch code{height:100%;max-height:100%;box-sizing:border-box}.reveal .r-fit-text{display:inline-block;white-space:nowrap}.reveal .r-stack{display:grid}.reveal .r-stack>*{grid-area:1/1;margin:auto}.reveal .r-hstack,.reveal .r-vstack{display:flex}.reveal .r-hstack img,.reveal .r-hstack video,.reveal .r-vstack img,.reveal .r-vstack video{min-width:0;min-height:0;object-fit:contain}.reveal .r-vstack{flex-direction:column;align-items:center;justify-content:center}.reveal .r-hstack{flex-direction:row;align-items:center;justify-content:center}.reveal .items-stretch{align-items:stretch}.reveal .items-start{align-items:flex-start}.reveal .items-center{align-items:center}.reveal .items-end{align-items:flex-end}.reveal .justify-between{justify-content:space-between}.reveal .justify-around{justify-content:space-around}.reveal .justify-start{justify-content:flex-start}.reveal .justify-center{justify-content:center}.reveal .justify-end{justify-content:flex-end}html.reveal-full-page{width:100%;height:100%;height:100vh;height:calc(var(--vh,1vh) * 100);overflow:hidden}.reveal-viewport{height:100%;overflow:hidden;position:relative;line-height:1;margin:0;background-color:#fff;color:#000}.reveal-viewport:fullscreen{top:0!important;left:0!important;width:100%!important;height:100%!important;transform:none!important}.reveal .fragment{transition:all .2s ease}.reveal .fragment:not(.custom){opacity:0;visibility:hidden;will-change:opacity}.reveal .fragment.visible{opacity:1;visibility:inherit}.reveal .fragment.disabled{transition:none}.reveal .fragment.grow{opacity:1;visibility:inherit}.reveal .fragment.grow.visible{transform:scale(1.3)}.reveal .fragment.shrink{opacity:1;visibility:inherit}.reveal .fragment.shrink.visible{transform:scale(.7)}.reveal .fragment.zoom-in{transform:scale(.1)}.reveal .fragment.zoom-in.visible{transform:none}.reveal .fragment.fade-out{opacity:1;visibility:inherit}.reveal .fragment.fade-out.visible{opacity:0;visibility:hidden}.reveal .fragment.semi-fade-out{opacity:1;visibility:inherit}.reveal .fragment.semi-fade-out.visible{opacity:.5;visibility:inherit}.reveal .fragment.strike{opacity:1;visibility:inherit}.reveal .fragment.strike.visible{text-decoration:line-through}.reveal .fragment.fade-up{transform:translate(0,40px)}.reveal .fragment.fade-up.visible{transform:translate(0,0)}.reveal .fragment.fade-down{transform:translate(0,-40px)}.reveal .fragment.fade-down.visible{transform:translate(0,0)}.reveal .fragment.fade-right{transform:translate(-40px,0)}.reveal .fragment.fade-right.visible{transform:translate(0,0)}.reveal .fragment.fade-left{transform:translate(40px,0)}.reveal .fragment.fade-left.visible{transform:translate(0,0)}.reveal .fragment.current-visible,.reveal .fragment.fade-in-then-out{opacity:0;visibility:hidden}.reveal .fragment.current-visible.current-fragment,.reveal .fragment.fade-in-then-out.current-fragment{opacity:1;visibility:inherit}.reveal .fragment.fade-in-then-semi-out{opacity:0;visibility:hidden}.reveal .fragment.fade-in-then-semi-out.visible{opacity:.5;visibility:inherit}.reveal .fragment.fade-in-then-semi-out.current-fragment{opacity:1;visibility:inherit}.reveal .fragment.highlight-blue,.reveal .fragment.highlight-current-blue,.reveal .fragment.highlight-current-green,.reveal .fragment.highlight-current-red,.reveal .fragment.highlight-green,.reveal .fragment.highlight-red{opacity:1;visibility:inherit}.reveal .fragment.highlight-red.visible{color:#ff2c2d}.reveal .fragment.highlight-green.visible{color:#17ff2e}.reveal .fragment.highlight-blue.visible{color:#1b91ff}.reveal .fragment.highlight-current-red.current-fragment{color:#ff2c2d}.reveal .fragment.highlight-current-green.current-fragment{color:#17ff2e}.reveal .fragment.highlight-current-blue.current-fragment{color:#1b91ff}.reveal:after{content:"";font-style:italic}.reveal iframe{z-index:1}.reveal a{position:relative}@keyframes bounce-right{0%,10%,25%,40%,50%{transform:translateX(0)}20%{transform:translateX(10px)}30%{transform:translateX(-5px)}}@keyframes bounce-left{0%,10%,25%,40%,50%{transform:translateX(0)}20%{transform:translateX(-10px)}30%{transform:translateX(5px)}}@keyframes bounce-down{0%,10%,25%,40%,50%{transform:translateY(0)}20%{transform:translateY(10px)}30%{transform:translateY(-5px)}}.reveal .controls{display:none;position:absolute;top:auto;bottom:12px;right:12px;left:auto;z-index:11;color:#000;pointer-events:none;font-size:10px}.reveal .controls button{position:absolute;padding:0;background-color:transparent;border:0;outline:0;cursor:pointer;color:currentColor;transform:scale(.9999);transition:color .2s ease,opacity .2s ease,transform .2s ease;z-index:2;pointer-events:auto;font-size:inherit;visibility:hidden;opacity:0;-webkit-appearance:none;-webkit-tap-highlight-color:transparent}.reveal .controls .controls-arrow:after,.reveal .controls .controls-arrow:before{content:"";position:absolute;top:0;left:0;width:2.6em;height:.5em;border-radius:.25em;background-color:currentColor;transition:all .15s ease,background-color .8s ease;transform-origin:.2em 50%;will-change:transform}.reveal .controls .controls-arrow{position:relative;width:3.6em;height:3.6em}.reveal .controls .controls-arrow:before{transform:translateX(.5em) translateY(1.55em) rotate(45deg)}.reveal .controls .controls-arrow:after{transform:translateX(.5em) translateY(1.55em) rotate(-45deg)}.reveal .controls .controls-arrow:hover:before{transform:translateX(.5em) translateY(1.55em) rotate(40deg)}.reveal .controls .controls-arrow:hover:after{transform:translateX(.5em) translateY(1.55em) rotate(-40deg)}.reveal .controls .controls-arrow:active:before{transform:translateX(.5em) translateY(1.55em) rotate(36deg)}.reveal .controls .controls-arrow:active:after{transform:translateX(.5em) translateY(1.55em) rotate(-36deg)}.reveal .controls .navigate-left{right:6.4em;bottom:3.2em;transform:translateX(-10px)}.reveal .controls .navigate-left.highlight{animation:bounce-left 2s 50 both ease-out}.reveal .controls .navigate-right{right:0;bottom:3.2em;transform:translateX(10px)}.reveal .controls .navigate-right .controls-arrow{transform:rotate(180deg)}.reveal .controls .navigate-right.highlight{animation:bounce-right 2s 50 both ease-out}.reveal .controls .navigate-up{right:3.2em;bottom:6.4em;transform:translateY(-10px)}.reveal .controls .navigate-up .controls-arrow{transform:rotate(90deg)}.reveal .controls .navigate-down{right:3.2em;bottom:-1.4em;padding-bottom:1.4em;transform:translateY(10px)}.reveal .controls .navigate-down .controls-arrow{transform:rotate(-90deg)}.reveal .controls .navigate-down.highlight{animation:bounce-down 2s 50 both ease-out}.reveal .controls[data-controls-back-arrows=faded] .navigate-up.enabled{opacity:.3}.reveal .controls[data-controls-back-arrows=faded] .navigate-up.enabled:hover{opacity:1}.reveal .controls[data-controls-back-arrows=hidden] .navigate-up.enabled{opacity:0;visibility:hidden}.reveal .controls .enabled{visibility:visible;opacity:.9;cursor:pointer;transform:none}.reveal .controls .enabled.fragmented{opacity:.5}.reveal .controls .enabled.fragmented:hover,.reveal .controls .enabled:hover{opacity:1}.reveal:not(.rtl) .controls[data-controls-back-arrows=faded] .navigate-left.enabled{opacity:.3}.reveal:not(.rtl) .controls[data-controls-back-arrows=faded] .navigate-left.enabled:hover{opacity:1}.reveal:not(.rtl) .controls[data-controls-back-arrows=hidden] .navigate-left.enabled{opacity:0;visibility:hidden}.reveal.rtl .controls[data-controls-back-arrows=faded] .navigate-right.enabled{opacity:.3}.reveal.rtl .controls[data-controls-back-arrows=faded] .navigate-right.enabled:hover{opacity:1}.reveal.rtl .controls[data-controls-back-arrows=hidden] .navigate-right.enabled{opacity:0;visibility:hidden}.reveal[data-navigation-mode=linear].has-horizontal-slides .navigate-down,.reveal[data-navigation-mode=linear].has-horizontal-slides .navigate-up{display:none}.reveal:not(.has-vertical-slides) .controls .navigate-left,.reveal[data-navigation-mode=linear].has-horizontal-slides .navigate-left{bottom:1.4em;right:5.5em}.reveal:not(.has-vertical-slides) .controls .navigate-right,.reveal[data-navigation-mode=linear].has-horizontal-slides .navigate-right{bottom:1.4em;right:.5em}.reveal:not(.has-horizontal-slides) .controls .navigate-up{right:1.4em;bottom:5em}.reveal:not(.has-horizontal-slides) .controls .navigate-down{right:1.4em;bottom:.5em}.reveal.has-dark-background .controls{color:#fff}.reveal.has-light-background .controls{color:#000}.reveal.no-hover .controls .controls-arrow:active:before,.reveal.no-hover .controls .controls-arrow:hover:before{transform:translateX(.5em) translateY(1.55em) rotate(45deg)}.reveal.no-hover .controls .controls-arrow:active:after,.reveal.no-hover .controls .controls-arrow:hover:after{transform:translateX(.5em) translateY(1.55em) rotate(-45deg)}@media screen and (min-width:500px){.reveal .controls[data-controls-layout=edges]{top:0;right:0;bottom:0;left:0}.reveal .controls[data-controls-layout=edges] .navigate-down,.reveal .controls[data-controls-layout=edges] .navigate-left,.reveal .controls[data-controls-layout=edges] .navigate-right,.reveal .controls[data-controls-layout=edges] .navigate-up{bottom:auto;right:auto}.reveal .controls[data-controls-layout=edges] .navigate-left{top:50%;left:.8em;margin-top:-1.8em}.reveal .controls[data-controls-layout=edges] .navigate-right{top:50%;right:.8em;margin-top:-1.8em}.reveal .controls[data-controls-layout=edges] .navigate-up{top:.8em;left:50%;margin-left:-1.8em}.reveal .controls[data-controls-layout=edges] .navigate-down{bottom:-.3em;left:50%;margin-left:-1.8em}}.reveal .progress{position:absolute;display:none;height:3px;width:100%;bottom:0;left:0;z-index:10;background-color:rgba(0,0,0,.2);color:#fff}.reveal .progress:after{content:"";display:block;position:absolute;height:10px;width:100%;top:-10px}.reveal .progress span{display:block;height:100%;width:100%;background-color:currentColor;transition:transform .8s cubic-bezier(.26,.86,.44,.985);transform-origin:0 0;transform:scaleX(0)}.reveal .slide-number{position:absolute;display:block;right:8px;bottom:8px;z-index:31;font-family:Helvetica,sans-serif;font-size:12px;line-height:1;color:#fff;background-color:rgba(0,0,0,.4);padding:5px}.reveal .slide-number a{color:currentColor}.reveal .slide-number-delimiter{margin:0 3px}.reveal{position:relative;width:100%;height:100%;overflow:hidden;touch-action:pinch-zoom}.reveal.embedded{touch-action:pan-y}.reveal .slides{position:absolute;width:100%;height:100%;top:0;right:0;bottom:0;left:0;margin:auto;pointer-events:none;overflow:visible;z-index:1;text-align:center;perspective:600px;perspective-origin:50% 40%}.reveal .slides>section{perspective:600px}.reveal .slides>section,.reveal .slides>section>section{display:none;position:absolute;width:100%;pointer-events:auto;z-index:10;transform-style:flat;transition:transform-origin .8s cubic-bezier(.26,.86,.44,.985),transform .8s cubic-bezier(.26,.86,.44,.985),visibility .8s cubic-bezier(.26,.86,.44,.985),opacity .8s cubic-bezier(.26,.86,.44,.985)}.reveal[data-transition-speed=fast] .slides section{transition-duration:.4s}.reveal[data-transition-speed=slow] .slides section{transition-duration:1.2s}.reveal .slides section[data-transition-speed=fast]{transition-duration:.4s}.reveal .slides section[data-transition-speed=slow]{transition-duration:1.2s}.reveal .slides>section.stack{padding-top:0;padding-bottom:0;pointer-events:none;height:100%}.reveal .slides>section.present,.reveal .slides>section>section.present{display:block;z-index:11;opacity:1}.reveal .slides>section:empty,.reveal .slides>section>section:empty,.reveal .slides>section>section[data-background-interactive],.reveal .slides>section[data-background-interactive]{pointer-events:none}.reveal.center,.reveal.center .slides,.reveal.center .slides section{min-height:0!important}.reveal .slides>section:not(.present),.reveal .slides>section>section:not(.present){pointer-events:none}.reveal.overview .slides>section,.reveal.overview .slides>section>section{pointer-events:auto}.reveal .slides>section.future,.reveal .slides>section.future>section,.reveal .slides>section.past,.reveal .slides>section.past>section,.reveal .slides>section>section.future,.reveal .slides>section>section.past{opacity:0}.reveal .slides>section[data-transition=slide].past,.reveal .slides>section[data-transition~=slide-out].past,.reveal.slide .slides>section:not([data-transition]).past{transform:translate(-150%,0)}.reveal .slides>section[data-transition=slide].future,.reveal .slides>section[data-transition~=slide-in].future,.reveal.slide .slides>section:not([data-transition]).future{transform:translate(150%,0)}.reveal .slides>section>section[data-transition=slide].past,.reveal .slides>section>section[data-transition~=slide-out].past,.reveal.slide .slides>section>section:not([data-transition]).past{transform:translate(0,-150%)}.reveal .slides>section>section[data-transition=slide].future,.reveal .slides>section>section[data-transition~=slide-in].future,.reveal.slide .slides>section>section:not([data-transition]).future{transform:translate(0,150%)}.reveal .slides>section[data-transition=linear].past,.reveal .slides>section[data-transition~=linear-out].past,.reveal.linear .slides>section:not([data-transition]).past{transform:translate(-150%,0)}.reveal .slides>section[data-transition=linear].future,.reveal .slides>section[data-transition~=linear-in].future,.reveal.linear .slides>section:not([data-transition]).future{transform:translate(150%,0)}.reveal .slides>section>section[data-transition=linear].past,.reveal .slides>section>section[data-transition~=linear-out].past,.reveal.linear .slides>section>section:not([data-transition]).past{transform:translate(0,-150%)}.reveal .slides>section>section[data-transition=linear].future,.reveal .slides>section>section[data-transition~=linear-in].future,.reveal.linear .slides>section>section:not([data-transition]).future{transform:translate(0,150%)}.reveal .slides section[data-transition=default].stack,.reveal.default .slides section.stack{transform-style:preserve-3d}.reveal .slides>section[data-transition=default].past,.reveal .slides>section[data-transition~=default-out].past,.reveal.default .slides>section:not([data-transition]).past{transform:translate3d(-100%,0,0) rotateY(-90deg) translate3d(-100%,0,0)}.reveal .slides>section[data-transition=default].future,.reveal .slides>section[data-transition~=default-in].future,.reveal.default .slides>section:not([data-transition]).future{transform:translate3d(100%,0,0) rotateY(90deg) translate3d(100%,0,0)}.reveal .slides>section>section[data-transition=default].past,.reveal .slides>section>section[data-transition~=default-out].past,.reveal.default .slides>section>section:not([data-transition]).past{transform:translate3d(0,-300px,0) rotateX(70deg) translate3d(0,-300px,0)}.reveal .slides>section>section[data-transition=default].future,.reveal .slides>section>section[data-transition~=default-in].future,.reveal.default .slides>section>section:not([data-transition]).future{transform:translate3d(0,300px,0) rotateX(-70deg) translate3d(0,300px,0)}.reveal .slides section[data-transition=convex].stack,.reveal.convex .slides section.stack{transform-style:preserve-3d}.reveal .slides>section[data-transition=convex].past,.reveal .slides>section[data-transition~=convex-out].past,.reveal.convex .slides>section:not([data-transition]).past{transform:translate3d(-100%,0,0) rotateY(-90deg) translate3d(-100%,0,0)}.reveal .slides>section[data-transition=convex].future,.reveal .slides>section[data-transition~=convex-in].future,.reveal.convex .slides>section:not([data-transition]).future{transform:translate3d(100%,0,0) rotateY(90deg) translate3d(100%,0,0)}.reveal .slides>section>section[data-transition=convex].past,.reveal .slides>section>section[data-transition~=convex-out].past,.reveal.convex .slides>section>section:not([data-transition]).past{transform:translate3d(0,-300px,0) rotateX(70deg) translate3d(0,-300px,0)}.reveal .slides>section>section[data-transition=convex].future,.reveal .slides>section>section[data-transition~=convex-in].future,.reveal.convex .slides>section>section:not([data-transition]).future{transform:translate3d(0,300px,0) rotateX(-70deg) translate3d(0,300px,0)}.reveal .slides section[data-transition=concave].stack,.reveal.concave .slides section.stack{transform-style:preserve-3d}.reveal .slides>section[data-transition=concave].past,.reveal .slides>section[data-transition~=concave-out].past,.reveal.concave .slides>section:not([data-transition]).past{transform:translate3d(-100%,0,0) rotateY(90deg) translate3d(-100%,0,0)}.reveal .slides>section[data-transition=concave].future,.reveal .slides>section[data-transition~=concave-in].future,.reveal.concave .slides>section:not([data-transition]).future{transform:translate3d(100%,0,0) rotateY(-90deg) translate3d(100%,0,0)}.reveal .slides>section>section[data-transition=concave].past,.reveal .slides>section>section[data-transition~=concave-out].past,.reveal.concave .slides>section>section:not([data-transition]).past{transform:translate3d(0,-80%,0) rotateX(-70deg) translate3d(0,-80%,0)}.reveal .slides>section>section[data-transition=concave].future,.reveal .slides>section>section[data-transition~=concave-in].future,.reveal.concave .slides>section>section:not([data-transition]).future{transform:translate3d(0,80%,0) rotateX(70deg) translate3d(0,80%,0)}.reveal .slides section[data-transition=zoom],.reveal.zoom .slides section:not([data-transition]){transition-timing-function:ease}.reveal .slides>section[data-transition=zoom].past,.reveal .slides>section[data-transition~=zoom-out].past,.reveal.zoom .slides>section:not([data-transition]).past{visibility:hidden;transform:scale(16)}.reveal .slides>section[data-transition=zoom].future,.reveal .slides>section[data-transition~=zoom-in].future,.reveal.zoom .slides>section:not([data-transition]).future{visibility:hidden;transform:scale(.2)}.reveal .slides>section>section[data-transition=zoom].past,.reveal .slides>section>section[data-transition~=zoom-out].past,.reveal.zoom .slides>section>section:not([data-transition]).past{transform:scale(16)}.reveal .slides>section>section[data-transition=zoom].future,.reveal .slides>section>section[data-transition~=zoom-in].future,.reveal.zoom .slides>section>section:not([data-transition]).future{transform:scale(.2)}.reveal.cube .slides{perspective:1300px}.reveal.cube .slides section{padding:30px;min-height:700px;backface-visibility:hidden;box-sizing:border-box;transform-style:preserve-3d}.reveal.center.cube .slides section{min-height:0}.reveal.cube .slides section:not(.stack):before{content:"";position:absolute;display:block;width:100%;height:100%;left:0;top:0;background:rgba(0,0,0,.1);border-radius:4px;transform:translateZ(-20px)}.reveal.cube .slides section:not(.stack):after{content:"";position:absolute;display:block;width:90%;height:30px;left:5%;bottom:0;background:0 0;z-index:1;border-radius:4px;box-shadow:0 95px 25px rgba(0,0,0,.2);transform:translateZ(-90px) rotateX(65deg)}.reveal.cube .slides>section.stack{padding:0;background:0 0}.reveal.cube .slides>section.past{transform-origin:100% 0;transform:translate3d(-100%,0,0) rotateY(-90deg)}.reveal.cube .slides>section.future{transform-origin:0 0;transform:translate3d(100%,0,0) rotateY(90deg)}.reveal.cube .slides>section>section.past{transform-origin:0 100%;transform:translate3d(0,-100%,0) rotateX(90deg)}.reveal.cube .slides>section>section.future{transform-origin:0 0;transform:translate3d(0,100%,0) rotateX(-90deg)}.reveal.page .slides{perspective-origin:0 50%;perspective:3000px}.reveal.page .slides section{padding:30px;min-height:700px;box-sizing:border-box;transform-style:preserve-3d}.reveal.page .slides section.past{z-index:12}.reveal.page .slides section:not(.stack):before{content:"";position:absolute;display:block;width:100%;height:100%;left:0;top:0;background:rgba(0,0,0,.1);transform:translateZ(-20px)}.reveal.page .slides section:not(.stack):after{content:"";position:absolute;display:block;width:90%;height:30px;left:5%;bottom:0;background:0 0;z-index:1;border-radius:4px;box-shadow:0 95px 25px rgba(0,0,0,.2);-webkit-transform:translateZ(-90px) rotateX(65deg)}.reveal.page .slides>section.stack{padding:0;background:0 0}.reveal.page .slides>section.past{transform-origin:0 0;transform:translate3d(-40%,0,0) rotateY(-80deg)}.reveal.page .slides>section.future{transform-origin:100% 0;transform:translate3d(0,0,0)}.reveal.page .slides>section>section.past{transform-origin:0 0;transform:translate3d(0,-40%,0) rotateX(80deg)}.reveal.page .slides>section>section.future{transform-origin:0 100%;transform:translate3d(0,0,0)}.reveal .slides section[data-transition=fade],.reveal.fade .slides section:not([data-transition]),.reveal.fade .slides>section>section:not([data-transition]){transform:none;transition:opacity .5s}.reveal.fade.overview .slides section,.reveal.fade.overview .slides>section>section{transition:none}.reveal .slides section[data-transition=none],.reveal.none .slides section:not([data-transition]){transform:none;transition:none}.reveal .pause-overlay{position:absolute;top:0;left:0;width:100%;height:100%;background:#000;visibility:hidden;opacity:0;z-index:100;transition:all 1s ease}.reveal .pause-overlay .resume-button{position:absolute;bottom:20px;right:20px;color:#ccc;border-radius:2px;padding:6px 14px;border:2px solid #ccc;font-size:16px;background:0 0;cursor:pointer}.reveal .pause-overlay .resume-button:hover{color:#fff;border-color:#fff}.reveal.paused .pause-overlay{visibility:visible;opacity:1}.reveal .no-transition,.reveal .no-transition *,.reveal .slides.disable-slide-transitions section{transition:none!important}.reveal .slides.disable-slide-transitions section{transform:none!important}.reveal .backgrounds{position:absolute;width:100%;height:100%;top:0;left:0;perspective:600px}.reveal .slide-background{display:none;position:absolute;width:100%;height:100%;opacity:0;visibility:hidden;overflow:hidden;background-color:rgba(0,0,0,0);transition:all .8s cubic-bezier(.26,.86,.44,.985)}.reveal .slide-background-content{position:absolute;width:100%;height:100%;background-position:50% 50%;background-repeat:no-repeat;background-size:cover}.reveal .slide-background.stack{display:block}.reveal .slide-background.present{opacity:1;visibility:visible;z-index:2}.print-pdf .reveal .slide-background{opacity:1!important;visibility:visible!important}.reveal .slide-background video{position:absolute;width:100%;height:100%;max-width:none;max-height:none;top:0;left:0;object-fit:cover}.reveal .slide-background[data-background-size=contain] video{object-fit:contain}.reveal>.backgrounds .slide-background[data-background-transition=none],.reveal[data-background-transition=none]>.backgrounds .slide-background:not([data-background-transition]){transition:none}.reveal>.backgrounds .slide-background[data-background-transition=slide],.reveal[data-background-transition=slide]>.backgrounds .slide-background:not([data-background-transition]){opacity:1}.reveal>.backgrounds .slide-background.past[data-background-transition=slide],.reveal[data-background-transition=slide]>.backgrounds .slide-background.past:not([data-background-transition]){transform:translate(-100%,0)}.reveal>.backgrounds .slide-background.future[data-background-transition=slide],.reveal[data-background-transition=slide]>.backgrounds .slide-background.future:not([data-background-transition]){transform:translate(100%,0)}.reveal>.backgrounds .slide-background>.slide-background.past[data-background-transition=slide],.reveal[data-background-transition=slide]>.backgrounds .slide-background>.slide-background.past:not([data-background-transition]){transform:translate(0,-100%)}.reveal>.backgrounds .slide-background>.slide-background.future[data-background-transition=slide],.reveal[data-background-transition=slide]>.backgrounds .slide-background>.slide-background.future:not([data-background-transition]){transform:translate(0,100%)}.reveal>.backgrounds .slide-background.past[data-background-transition=convex],.reveal[data-background-transition=convex]>.backgrounds .slide-background.past:not([data-background-transition]){opacity:0;transform:translate3d(-100%,0,0) rotateY(-90deg) translate3d(-100%,0,0)}.reveal>.backgrounds .slide-background.future[data-background-transition=convex],.reveal[data-background-transition=convex]>.backgrounds .slide-background.future:not([data-background-transition]){opacity:0;transform:translate3d(100%,0,0) rotateY(90deg) translate3d(100%,0,0)}.reveal>.backgrounds .slide-background>.slide-background.past[data-background-transition=convex],.reveal[data-background-transition=convex]>.backgrounds .slide-background>.slide-background.past:not([data-background-transition]){opacity:0;transform:translate3d(0,-100%,0) rotateX(90deg) translate3d(0,-100%,0)}.reveal>.backgrounds .slide-background>.slide-background.future[data-background-transition=convex],.reveal[data-background-transition=convex]>.backgrounds .slide-background>.slide-background.future:not([data-background-transition]){opacity:0;transform:translate3d(0,100%,0) rotateX(-90deg) translate3d(0,100%,0)}.reveal>.backgrounds .slide-background.past[data-background-transition=concave],.reveal[data-background-transition=concave]>.backgrounds .slide-background.past:not([data-background-transition]){opacity:0;transform:translate3d(-100%,0,0) rotateY(90deg) translate3d(-100%,0,0)}.reveal>.backgrounds .slide-background.future[data-background-transition=concave],.reveal[data-background-transition=concave]>.backgrounds .slide-background.future:not([data-background-transition]){opacity:0;transform:translate3d(100%,0,0) rotateY(-90deg) translate3d(100%,0,0)}.reveal>.backgrounds .slide-background>.slide-background.past[data-background-transition=concave],.reveal[data-background-transition=concave]>.backgrounds .slide-background>.slide-background.past:not([data-background-transition]){opacity:0;transform:translate3d(0,-100%,0) rotateX(-90deg) translate3d(0,-100%,0)}.reveal>.backgrounds .slide-background>.slide-background.future[data-background-transition=concave],.reveal[data-background-transition=concave]>.backgrounds .slide-background>.slide-background.future:not([data-background-transition]){opacity:0;transform:translate3d(0,100%,0) rotateX(90deg) translate3d(0,100%,0)}.reveal>.backgrounds .slide-background[data-background-transition=zoom],.reveal[data-background-transition=zoom]>.backgrounds .slide-background:not([data-background-transition]){transition-timing-function:ease}.reveal>.backgrounds .slide-background.past[data-background-transition=zoom],.reveal[data-background-transition=zoom]>.backgrounds .slide-background.past:not([data-background-transition]){opacity:0;visibility:hidden;transform:scale(16)}.reveal>.backgrounds .slide-background.future[data-background-transition=zoom],.reveal[data-background-transition=zoom]>.backgrounds .slide-background.future:not([data-background-transition]){opacity:0;visibility:hidden;transform:scale(.2)}.reveal>.backgrounds .slide-background>.slide-background.past[data-background-transition=zoom],.reveal[data-background-transition=zoom]>.backgrounds .slide-background>.slide-background.past:not([data-background-transition]){opacity:0;visibility:hidden;transform:scale(16)}.reveal>.backgrounds .slide-background>.slide-background.future[data-background-transition=zoom],.reveal[data-background-transition=zoom]>.backgrounds .slide-background>.slide-background.future:not([data-background-transition]){opacity:0;visibility:hidden;transform:scale(.2)}.reveal[data-transition-speed=fast]>.backgrounds .slide-background{transition-duration:.4s}.reveal[data-transition-speed=slow]>.backgrounds .slide-background{transition-duration:1.2s}.reveal [data-auto-animate-target^=unmatched]{will-change:opacity}.reveal section[data-auto-animate]:not(.stack):not([data-auto-animate=running]) [data-auto-animate-target^=unmatched]{opacity:0}.reveal.overview{perspective-origin:50% 50%;perspective:700px}.reveal.overview .slides{-moz-transform-style:preserve-3d}.reveal.overview .slides section{height:100%;top:0!important;opacity:1!important;overflow:hidden;visibility:visible!important;cursor:pointer;box-sizing:border-box}.reveal.overview .slides section.present,.reveal.overview .slides section:hover{outline:10px solid rgba(150,150,150,.4);outline-offset:10px}.reveal.overview .slides section .fragment{opacity:1;transition:none}.reveal.overview .slides section:after,.reveal.overview .slides section:before{display:none!important}.reveal.overview .slides>section.stack{padding:0;top:0!important;background:0 0;outline:0;overflow:visible}.reveal.overview .backgrounds{perspective:inherit;-moz-transform-style:preserve-3d}.reveal.overview .backgrounds .slide-background{opacity:1;visibility:visible;outline:10px solid rgba(150,150,150,.1);outline-offset:10px}.reveal.overview .backgrounds .slide-background.stack{overflow:visible}.reveal.overview .slides section,.reveal.overview-deactivating .slides section{transition:none}.reveal.overview .backgrounds .slide-background,.reveal.overview-deactivating .backgrounds .slide-background{transition:none}.reveal.rtl .slides,.reveal.rtl .slides h1,.reveal.rtl .slides h2,.reveal.rtl .slides h3,.reveal.rtl .slides h4,.reveal.rtl .slides h5,.reveal.rtl .slides h6{direction:rtl;font-family:sans-serif}.reveal.rtl code,.reveal.rtl pre{direction:ltr}.reveal.rtl ol,.reveal.rtl ul{text-align:right}.reveal.rtl .progress span{transform-origin:100% 0}.reveal.has-parallax-background .backgrounds{transition:all .8s ease}.reveal.has-parallax-background[data-transition-speed=fast] .backgrounds{transition-duration:.4s}.reveal.has-parallax-background[data-transition-speed=slow] .backgrounds{transition-duration:1.2s}.reveal>.overlay{position:absolute;top:0;left:0;width:100%;height:100%;z-index:1000;background:rgba(0,0,0,.9);transition:all .3s ease}.reveal>.overlay .spinner{position:absolute;display:block;top:50%;left:50%;width:32px;height:32px;margin:-16px 0 0 -16px;z-index:10;background-image:url(data:image/gif;base64,R0lGODlhIAAgAPMAAJmZmf%2F%2F%2F6%2Bvr8nJybW1tcDAwOjo6Nvb26ioqKOjo7Ozs%2FLy8vz8%2FAAAAAAAAAAAACH%2FC05FVFNDQVBFMi4wAwEAAAAh%2FhpDcmVhdGVkIHdpdGggYWpheGxvYWQuaW5mbwAh%2BQQJCgAAACwAAAAAIAAgAAAE5xDISWlhperN52JLhSSdRgwVo1ICQZRUsiwHpTJT4iowNS8vyW2icCF6k8HMMBkCEDskxTBDAZwuAkkqIfxIQyhBQBFvAQSDITM5VDW6XNE4KagNh6Bgwe60smQUB3d4Rz1ZBApnFASDd0hihh12BkE9kjAJVlycXIg7CQIFA6SlnJ87paqbSKiKoqusnbMdmDC2tXQlkUhziYtyWTxIfy6BE8WJt5YJvpJivxNaGmLHT0VnOgSYf0dZXS7APdpB309RnHOG5gDqXGLDaC457D1zZ%2FV%2FnmOM82XiHRLYKhKP1oZmADdEAAAh%2BQQJCgAAACwAAAAAIAAgAAAE6hDISWlZpOrNp1lGNRSdRpDUolIGw5RUYhhHukqFu8DsrEyqnWThGvAmhVlteBvojpTDDBUEIFwMFBRAmBkSgOrBFZogCASwBDEY%2FCZSg7GSE0gSCjQBMVG023xWBhklAnoEdhQEfyNqMIcKjhRsjEdnezB%2BA4k8gTwJhFuiW4dokXiloUepBAp5qaKpp6%2BHo7aWW54wl7obvEe0kRuoplCGepwSx2jJvqHEmGt6whJpGpfJCHmOoNHKaHx61WiSR92E4lbFoq%2BB6QDtuetcaBPnW6%2BO7wDHpIiK9SaVK5GgV543tzjgGcghAgAh%2BQQJCgAAACwAAAAAIAAgAAAE7hDISSkxpOrN5zFHNWRdhSiVoVLHspRUMoyUakyEe8PTPCATW9A14E0UvuAKMNAZKYUZCiBMuBakSQKG8G2FzUWox2AUtAQFcBKlVQoLgQReZhQlCIJesQXI5B0CBnUMOxMCenoCfTCEWBsJColTMANldx15BGs8B5wlCZ9Po6OJkwmRpnqkqnuSrayqfKmqpLajoiW5HJq7FL1Gr2mMMcKUMIiJgIemy7xZtJsTmsM4xHiKv5KMCXqfyUCJEonXPN2rAOIAmsfB3uPoAK%2B%2BG%2Bw48edZPK%2BM6hLJpQg484enXIdQFSS1u6UhksENEQAAIfkECQoAAAAsAAAAACAAIAAABOcQyEmpGKLqzWcZRVUQnZYg1aBSh2GUVEIQ2aQOE%2BG%2BcD4ntpWkZQj1JIiZIogDFFyHI0UxQwFugMSOFIPJftfVAEoZLBbcLEFhlQiqGp1Vd140AUklUN3eCA51C1EWMzMCezCBBmkxVIVHBWd3HHl9JQOIJSdSnJ0TDKChCwUJjoWMPaGqDKannasMo6WnM562R5YluZRwur0wpgqZE7NKUm%2BFNRPIhjBJxKZteWuIBMN4zRMIVIhffcgojwCF117i4nlLnY5ztRLsnOk%2BaV%2BoJY7V7m76PdkS4trKcdg0Zc0tTcKkRAAAIfkECQoAAAAsAAAAACAAIAAABO4QyEkpKqjqzScpRaVkXZWQEximw1BSCUEIlDohrft6cpKCk5xid5MNJTaAIkekKGQkWyKHkvhKsR7ARmitkAYDYRIbUQRQjWBwJRzChi9CRlBcY1UN4g0%2FVNB0AlcvcAYHRyZPdEQFYV8ccwR5HWxEJ02YmRMLnJ1xCYp0Y5idpQuhopmmC2KgojKasUQDk5BNAwwMOh2RtRq5uQuPZKGIJQIGwAwGf6I0JXMpC8C7kXWDBINFMxS4DKMAWVWAGYsAdNqW5uaRxkSKJOZKaU3tPOBZ4DuK2LATgJhkPJMgTwKCdFjyPHEnKxFCDhEAACH5BAkKAAAALAAAAAAgACAAAATzEMhJaVKp6s2nIkolIJ2WkBShpkVRWqqQrhLSEu9MZJKK9y1ZrqYK9WiClmvoUaF8gIQSNeF1Er4MNFn4SRSDARWroAIETg1iVwuHjYB1kYc1mwruwXKC9gmsJXliGxc%2BXiUCby9ydh1sOSdMkpMTBpaXBzsfhoc5l58Gm5yToAaZhaOUqjkDgCWNHAULCwOLaTmzswadEqggQwgHuQsHIoZCHQMMQgQGubVEcxOPFAcMDAYUA85eWARmfSRQCdcMe0zeP1AAygwLlJtPNAAL19DARdPzBOWSm1brJBi45soRAWQAAkrQIykShQ9wVhHCwCQCACH5BAkKAAAALAAAAAAgACAAAATrEMhJaVKp6s2nIkqFZF2VIBWhUsJaTokqUCoBq%2BE71SRQeyqUToLA7VxF0JDyIQh%2FMVVPMt1ECZlfcjZJ9mIKoaTl1MRIl5o4CUKXOwmyrCInCKqcWtvadL2SYhyASyNDJ0uIiRMDjI0Fd30%2FiI2UA5GSS5UDj2l6NoqgOgN4gksEBgYFf0FDqKgHnyZ9OX8HrgYHdHpcHQULXAS2qKpENRg7eAMLC7kTBaixUYFkKAzWAAnLC7FLVxLWDBLKCwaKTULgEwbLA4hJtOkSBNqITT3xEgfLpBtzE%2FjiuL04RGEBgwWhShRgQExHBAAh%2BQQJCgAAACwAAAAAIAAgAAAE7xDISWlSqerNpyJKhWRdlSAVoVLCWk6JKlAqAavhO9UkUHsqlE6CwO1cRdCQ8iEIfzFVTzLdRAmZX3I2SfZiCqGk5dTESJeaOAlClzsJsqwiJwiqnFrb2nS9kmIcgEsjQydLiIlHehhpejaIjzh9eomSjZR%2BipslWIRLAgMDOR2DOqKogTB9pCUJBagDBXR6XB0EBkIIsaRsGGMMAxoDBgYHTKJiUYEGDAzHC9EACcUGkIgFzgwZ0QsSBcXHiQvOwgDdEwfFs0sDzt4S6BK4xYjkDOzn0unFeBzOBijIm1Dgmg5YFQwsCMjp1oJ8LyIAACH5BAkKAAAALAAAAAAgACAAAATwEMhJaVKp6s2nIkqFZF2VIBWhUsJaTokqUCoBq%2BE71SRQeyqUToLA7VxF0JDyIQh%2FMVVPMt1ECZlfcjZJ9mIKoaTl1MRIl5o4CUKXOwmyrCInCKqcWtvadL2SYhyASyNDJ0uIiUd6GGl6NoiPOH16iZKNlH6KmyWFOggHhEEvAwwMA0N9GBsEC6amhnVcEwavDAazGwIDaH1ipaYLBUTCGgQDA8NdHz0FpqgTBwsLqAbWAAnIA4FWKdMLGdYGEgraigbT0OITBcg5QwPT4xLrROZL6AuQAPUS7bxLpoWidY0JtxLHKhwwMJBTHgPKdEQAACH5BAkKAAAALAAAAAAgACAAAATrEMhJaVKp6s2nIkqFZF2VIBWhUsJaTokqUCoBq%2BE71SRQeyqUToLA7VxF0JDyIQh%2FMVVPMt1ECZlfcjZJ9mIKoaTl1MRIl5o4CUKXOwmyrCInCKqcWtvadL2SYhyASyNDJ0uIiUd6GAULDJCRiXo1CpGXDJOUjY%2BYip9DhToJA4RBLwMLCwVDfRgbBAaqqoZ1XBMHswsHtxtFaH1iqaoGNgAIxRpbFAgfPQSqpbgGBqUD1wBXeCYp1AYZ19JJOYgH1KwA4UBvQwXUBxPqVD9L3sbp2BNk2xvvFPJd%2BMFCN6HAAIKgNggY0KtEBAAh%2BQQJCgAAACwAAAAAIAAgAAAE6BDISWlSqerNpyJKhWRdlSAVoVLCWk6JKlAqAavhO9UkUHsqlE6CwO1cRdCQ8iEIfzFVTzLdRAmZX3I2SfYIDMaAFdTESJeaEDAIMxYFqrOUaNW4E4ObYcCXaiBVEgULe0NJaxxtYksjh2NLkZISgDgJhHthkpU4mW6blRiYmZOlh4JWkDqILwUGBnE6TYEbCgevr0N1gH4At7gHiRpFaLNrrq8HNgAJA70AWxQIH1%2BvsYMDAzZQPC9VCNkDWUhGkuE5PxJNwiUK4UfLzOlD4WvzAHaoG9nxPi5d%2BjYUqfAhhykOFwJWiAAAIfkECQoAAAAsAAAAACAAIAAABPAQyElpUqnqzaciSoVkXVUMFaFSwlpOCcMYlErAavhOMnNLNo8KsZsMZItJEIDIFSkLGQoQTNhIsFehRww2CQLKF0tYGKYSg%2BygsZIuNqJksKgbfgIGepNo2cIUB3V1B3IvNiBYNQaDSTtfhhx0CwVPI0UJe0%2Bbm4g5VgcGoqOcnjmjqDSdnhgEoamcsZuXO1aWQy8KAwOAuTYYGwi7w5h%2BKr0SJ8MFihpNbx%2B4Erq7BYBuzsdiH1jCAzoSfl0rVirNbRXlBBlLX%2BBP0XJLAPGzTkAuAOqb0WT5AH7OcdCm5B8TgRwSRKIHQtaLCwg1RAAAOwAAAAAAAAAAAA%3D%3D);visibility:visible;opacity:.6;transition:all .3s ease}.reveal>.overlay header{position:absolute;left:0;top:0;width:100%;padding:5px;z-index:2;box-sizing:border-box}.reveal>.overlay header a{display:inline-block;width:40px;height:40px;line-height:36px;padding:0 10px;float:right;opacity:.6;box-sizing:border-box}.reveal>.overlay header a:hover{opacity:1}.reveal>.overlay header a .icon{display:inline-block;width:20px;height:20px;background-position:50% 50%;background-size:100%;background-repeat:no-repeat}.reveal>.overlay header a.close .icon{background-image:url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAABkklEQVRYR8WX4VHDMAxG6wnoJrABZQPYBCaBTWAD2g1gE5gg6OOsXuxIlr40d81dfrSJ9V4c2VLK7spHuTJ/5wpM07QXuXc5X0opX2tEJcadjHuV80li/FgxTIEK/5QBCICBD6xEhSMGHgQPgBgLiYVAB1dpSqKDawxTohFw4JSEA3clzgIBPCURwE2JucBR7rhPJJv5OpJwDX+SfDjgx1wACQeJG1aChP9K/IMmdZ8DtESV1WyP3Bt4MwM6sj4NMxMYiqUWHQu4KYA/SYkIjOsm3BXYWMKFDwU2khjCQ4ELJUJ4SmClRArOCmSXGuKma0fYD5CbzHxFpCSGAhfAVSSUGDUk2BWZaff2g6GE15BsBQ9nwmpIGDiyHQddwNTMKkbZaf9fajXQca1EX44puJZUsnY0ObGmITE3GVLCbEhQUjGVt146j6oasWN+49Vph2w1pZ5EansNZqKBm1txbU57iRRcZ86RWMDdWtBJUHBHwoQPi1GV+JCbntmvok7iTX4/Up9mgyTc/FJYDTcndgH/AA5A/CHsyEkVAAAAAElFTkSuQmCC)}.reveal>.overlay header a.external .icon{background-image:url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAcElEQVRYR+2WSQoAIQwEzf8f7XiOMkUQxUPlGkM3hVmiQfQR9GYnH1SsAQlI4DiBqkCMoNb9y2e90IAEJPAcgdznU9+engMaeJ7Azh5Y1U67gAho4DqBqmB1buAf0MB1AlVBek83ZPkmJMGc1wAR+AAqod/B97TRpQAAAABJRU5ErkJggg==)}.reveal>.overlay .viewport{position:absolute;display:flex;top:50px;right:0;bottom:0;left:0}.reveal>.overlay.overlay-preview .viewport iframe{width:100%;height:100%;max-width:100%;max-height:100%;border:0;opacity:0;visibility:hidden;transition:all .3s ease}.reveal>.overlay.overlay-preview.loaded .viewport iframe{opacity:1;visibility:visible}.reveal>.overlay.overlay-preview.loaded .viewport-inner{position:absolute;z-index:-1;left:0;top:45%;width:100%;text-align:center;letter-spacing:normal}.reveal>.overlay.overlay-preview .x-frame-error{opacity:0;transition:opacity .3s ease .3s}.reveal>.overlay.overlay-preview.loaded .x-frame-error{opacity:1}.reveal>.overlay.overlay-preview.loaded .spinner{opacity:0;visibility:hidden;transform:scale(.2)}.reveal>.overlay.overlay-help .viewport{overflow:auto;color:#fff}.reveal>.overlay.overlay-help .viewport .viewport-inner{width:600px;margin:auto;padding:20px 20px 80px 20px;text-align:center;letter-spacing:normal}.reveal>.overlay.overlay-help .viewport .viewport-inner .title{font-size:20px}.reveal>.overlay.overlay-help .viewport .viewport-inner table{border:1px solid #fff;border-collapse:collapse;font-size:16px}.reveal>.overlay.overlay-help .viewport .viewport-inner table td,.reveal>.overlay.overlay-help .viewport .viewport-inner table th{width:200px;padding:14px;border:1px solid #fff;vertical-align:middle}.reveal>.overlay.overlay-help .viewport .viewport-inner table th{padding-top:20px;padding-bottom:20px}.reveal .playback{position:absolute;left:15px;bottom:20px;z-index:30;cursor:pointer;transition:all .4s ease;-webkit-tap-highlight-color:transparent}.reveal.overview .playback{opacity:0;visibility:hidden}.reveal .hljs{min-height:100%}.reveal .hljs table{margin:initial}.reveal .hljs-ln-code,.reveal .hljs-ln-numbers{padding:0;border:0}.reveal .hljs-ln-numbers{opacity:.6;padding-right:.75em;text-align:right;vertical-align:top}.reveal .hljs.has-highlights tr:not(.highlight-line){opacity:.4}.reveal .hljs.has-highlights.fragment{transition:all .2s ease}.reveal .hljs:not(:first-child).fragment{position:absolute;top:0;left:0;width:100%;box-sizing:border-box}.reveal pre[data-auto-animate-target]{overflow:hidden}.reveal pre[data-auto-animate-target] code{height:100%}.reveal .roll{display:inline-block;line-height:1.2;overflow:hidden;vertical-align:top;perspective:400px;perspective-origin:50% 50%}.reveal .roll:hover{background:0 0;text-shadow:none}.reveal .roll span{display:block;position:relative;padding:0 2px;pointer-events:none;transition:all .4s ease;transform-origin:50% 0;transform-style:preserve-3d;backface-visibility:hidden}.reveal .roll:hover span{background:rgba(0,0,0,.5);transform:translate3d(0,0,-45px) rotateX(90deg)}.reveal .roll span:after{content:attr(data-title);display:block;position:absolute;left:0;top:0;padding:0 2px;backface-visibility:hidden;transform-origin:50% 0;transform:translate3d(0,110%,0) rotateX(-90deg)}.reveal aside.notes{display:none}.reveal .speaker-notes{display:none;position:absolute;width:33.3333333333%;height:100%;top:0;left:100%;padding:14px 18px 14px 18px;z-index:1;font-size:18px;line-height:1.4;border:1px solid rgba(0,0,0,.05);color:#222;background-color:#f5f5f5;overflow:auto;box-sizing:border-box;text-align:left;font-family:Helvetica,sans-serif;-webkit-overflow-scrolling:touch}.reveal .speaker-notes .notes-placeholder{color:#ccc;font-style:italic}.reveal .speaker-notes:focus{outline:0}.reveal .speaker-notes:before{content:"Speaker notes";display:block;margin-bottom:10px;opacity:.5}.reveal.show-notes{max-width:75%;overflow:visible}.reveal.show-notes .speaker-notes{display:block}@media screen and (min-width:1600px){.reveal .speaker-notes{font-size:20px}}@media screen and (max-width:1024px){.reveal.show-notes{border-left:0;max-width:none;max-height:70%;max-height:70vh;overflow:visible}.reveal.show-notes .speaker-notes{top:100%;left:0;width:100%;height:30vh;border:0}}@media screen and (max-width:600px){.reveal.show-notes{max-height:60%;max-height:60vh}.reveal.show-notes .speaker-notes{top:100%;height:40vh}.reveal .speaker-notes{font-size:14px}}.reveal .jump-to-slide{position:absolute;top:15px;left:15px;z-index:30;font-size:32px;-webkit-tap-highlight-color:transparent}.reveal .jump-to-slide-input{background:0 0;padding:8px;font-size:inherit;color:currentColor;border:0}.reveal .jump-to-slide-input::placeholder{color:currentColor;opacity:.5}.reveal.has-dark-background .jump-to-slide-input{color:#fff}.reveal.has-light-background .jump-to-slide-input{color:#222}.reveal .jump-to-slide-input:focus{outline:0}.zoomed .reveal *,.zoomed .reveal :after,.zoomed .reveal :before{backface-visibility:visible!important}.zoomed .reveal .controls,.zoomed .reveal .progress{opacity:0}.zoomed .reveal .roll span{background:0 0}.zoomed .reveal .roll span:after{visibility:hidden}html.print-pdf *{-webkit-print-color-adjust:exact}html.print-pdf{width:100%;height:100%;overflow:visible}html.print-pdf body{margin:0 auto!important;border:0;padding:0;float:none!important;overflow:visible}html.print-pdf .nestedarrow,html.print-pdf .reveal .controls,html.print-pdf .reveal .playback,html.print-pdf .reveal .progress,html.print-pdf .reveal.overview,html.print-pdf .state-background{display:none!important}html.print-pdf .reveal pre code{overflow:hidden!important}html.print-pdf .reveal{width:auto!important;height:auto!important;overflow:hidden!important}html.print-pdf .reveal .slides{position:static;width:100%!important;height:auto!important;zoom:1!important;pointer-events:initial;left:auto;top:auto;margin:0!important;padding:0!important;overflow:visible;display:block;perspective:none;perspective-origin:50% 50%}html.print-pdf .reveal .slides .pdf-page{position:relative;overflow:hidden;z-index:1;page-break-after:always}html.print-pdf .reveal .slides section{visibility:visible!important;display:block!important;position:absolute!important;margin:0!important;padding:0!important;box-sizing:border-box!important;min-height:1px;opacity:1!important;transform-style:flat!important;transform:none!important}html.print-pdf .reveal section.stack{position:relative!important;margin:0!important;padding:0!important;page-break-after:avoid!important;height:auto!important;min-height:auto!important}html.print-pdf .reveal img{box-shadow:none}html.print-pdf .reveal .backgrounds{display:none}html.print-pdf .reveal .slide-background{display:block!important;position:absolute;top:0;left:0;width:100%;height:100%;z-index:auto!important}html.print-pdf .reveal.show-notes{max-width:none;max-height:none}html.print-pdf .reveal .speaker-notes-pdf{display:block;width:100%;height:auto;max-height:none;top:auto;right:auto;bottom:auto;left:auto;z-index:100}html.print-pdf .reveal .speaker-notes-pdf[data-layout=separate-page]{position:relative;color:inherit;background-color:transparent;padding:20px;page-break-after:always;border:0}html.print-pdf .reveal .slide-number-pdf{display:block;position:absolute;font-size:14px}html.print-pdf .aria-status{display:none}@media print{html:not(.print-pdf){overflow:visible;width:auto;height:auto}html:not(.print-pdf) body{margin:0;padding:0;overflow:visible}html:not(.print-pdf) .reveal{background:#fff;font-size:20pt}html:not(.print-pdf) .reveal .backgrounds,html:not(.print-pdf) .reveal .controls,html:not(.print-pdf) .reveal .progress,html:not(.print-pdf) .reveal .slide-number,html:not(.print-pdf) .reveal .state-background{display:none!important}html:not(.print-pdf) .reveal li,html:not(.print-pdf) .reveal p,html:not(.print-pdf) .reveal td{font-size:20pt!important;color:#000}html:not(.print-pdf) .reveal h1,html:not(.print-pdf) .reveal h2,html:not(.print-pdf) .reveal h3,html:not(.print-pdf) .reveal h4,html:not(.print-pdf) .reveal h5,html:not(.print-pdf) .reveal h6{color:#000!important;height:auto;line-height:normal;text-align:left;letter-spacing:normal}html:not(.print-pdf) .reveal h1{font-size:28pt!important}html:not(.print-pdf) .reveal h2{font-size:24pt!important}html:not(.print-pdf) .reveal h3{font-size:22pt!important}html:not(.print-pdf) .reveal h4{font-size:22pt!important;font-variant:small-caps}html:not(.print-pdf) .reveal h5{font-size:21pt!important}html:not(.print-pdf) .reveal h6{font-size:20pt!important;font-style:italic}html:not(.print-pdf) .reveal a:link,html:not(.print-pdf) .reveal a:visited{color:#000!important;font-weight:700;text-decoration:underline}html:not(.print-pdf) .reveal div,html:not(.print-pdf) .reveal ol,html:not(.print-pdf) .reveal p,html:not(.print-pdf) .reveal ul{visibility:visible;position:static;width:auto;height:auto;display:block;overflow:visible;margin:0;text-align:left!important}html:not(.print-pdf) .reveal pre,html:not(.print-pdf) .reveal table{margin-left:0;margin-right:0}html:not(.print-pdf) .reveal pre code{padding:20px}html:not(.print-pdf) .reveal blockquote{margin:20px 0}html:not(.print-pdf) .reveal .slides{position:static!important;width:auto!important;height:auto!important;left:0!important;top:0!important;margin-left:0!important;margin-top:0!important;padding:0!important;zoom:1!important;transform:none!important;overflow:visible!important;display:block!important;text-align:left!important;perspective:none;perspective-origin:50% 50%}html:not(.print-pdf) .reveal .slides section{visibility:visible!important;position:static!important;width:auto!important;height:auto!important;display:block!important;overflow:visible!important;left:0!important;top:0!important;margin-left:0!important;margin-top:0!important;padding:60px 20px!important;z-index:auto!important;opacity:1!important;page-break-after:always!important;transform-style:flat!important;transform:none!important;transition:none!important}html:not(.print-pdf) .reveal .slides section.stack{padding:0!important}html:not(.print-pdf) .reveal .slides section:last-of-type{page-break-after:avoid!important}html:not(.print-pdf) .reveal .slides section .fragment{opacity:1!important;visibility:visible!important;transform:none!important}html:not(.print-pdf) .reveal .r-fit-text{white-space:normal!important}html:not(.print-pdf) .reveal section img{display:block;margin:15px 0;background:#fff;border:1px solid #666;box-shadow:none}html:not(.print-pdf) .reveal section small{font-size:.8em}html:not(.print-pdf) .reveal .hljs{max-height:100%;white-space:pre-wrap;word-wrap:break-word;word-break:break-word;font-size:15pt}html:not(.print-pdf) .reveal .hljs .hljs-ln-numbers{white-space:nowrap}html:not(.print-pdf) .reveal .hljs td{font-size:inherit!important;color:inherit!important}}
+      
+      </style>
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4.6.0/dist/theme/simple.css">
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.25/dist/katex.min.css">
+      
+      
+        <script src="https://cdn.jsdelivr.net/npm/reveal.js@4.6.0/dist/reveal.js"></script>
+      <script src="https://cdn.jsdelivr.net/npm/mermaid@11.12.1/dist/mermaid.min.js"></script>
+      
+      
+      <style>
+      code[class*=language-],pre[class*=language-]{color:#000;background:0 0;text-shadow:0 1px #fff;font-family:Consolas,Monaco,'Andale Mono','Ubuntu Mono',monospace;text-align:left;white-space:pre;word-spacing:normal;word-break:normal;word-wrap:normal;line-height:1.5;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-hyphens:none;-moz-hyphens:none;-ms-hyphens:none;hyphens:none}code[class*=language-] ::-moz-selection,code[class*=language-]::-moz-selection,pre[class*=language-] ::-moz-selection,pre[class*=language-]::-moz-selection{text-shadow:none;background:#b3d4fc}code[class*=language-] ::selection,code[class*=language-]::selection,pre[class*=language-] ::selection,pre[class*=language-]::selection{text-shadow:none;background:#b3d4fc}@media print{code[class*=language-],pre[class*=language-]{text-shadow:none}}pre[class*=language-]{padding:1em;margin:.5em 0;overflow:auto}:not(pre)>code[class*=language-],pre[class*=language-]{background:#f5f2f0}:not(pre)>code[class*=language-]{padding:.1em;border-radius:.3em;white-space:normal}.token.cdata,.token.comment,.token.doctype,.token.prolog{color:#708090}.token.punctuation{color:#999}.namespace{opacity:.7}.token.boolean,.token.constant,.token.deleted,.token.number,.token.property,.token.symbol,.token.tag{color:#905}.token.attr-name,.token.builtin,.token.char,.token.inserted,.token.selector,.token.string{color:#690}.language-css .token.string,.style .token.string,.token.entity,.token.operator,.token.url{color:#a67f59;background:hsla(0,0%,100%,.5)}.token.atrule,.token.attr-value,.token.keyword{color:#07a}.token.function{color:#dd4a68}.token.important,.token.regex,.token.variable{color:#e90}.token.bold,.token.important{font-weight:700}.token.italic{font-style:italic}.token.entity{cursor:help}pre[data-line]{position:relative;padding:1em 0 1em 3em}pre[data-line] .line-highlight-wrapper{position:absolute;top:0;left:0;background-color:transparent;display:block;width:100%}pre[data-line] .line-highlight{position:absolute;left:0;right:0;padding:inherit 0;margin-top:1em;background:hsla(24,20%,50%,.08);background:linear-gradient(to right,hsla(24,20%,50%,.1) 70%,hsla(24,20%,50%,0));pointer-events:none;line-height:inherit;white-space:pre}pre[data-line] .line-highlight:before,pre[data-line] .line-highlight[data-end]:after{content:attr(data-start);position:absolute;top:.4em;left:.6em;min-width:1em;padding:0 .5em;background-color:hsla(24,20%,50%,.4);color:#f4f1ef;font:bold 65%/1.5 sans-serif;text-align:center;vertical-align:.3em;border-radius:999px;text-shadow:none;box-shadow:0 1px #fff}pre[data-line] .line-highlight[data-end]:after{content:attr(data-end);top:auto;bottom:.4em}.markdown-preview{width:100%;height:100%;box-sizing:border-box}.markdown-preview ul{list-style:disc}.markdown-preview ul ul{list-style:circle}.markdown-preview ul ul ul{list-style:square}.markdown-preview ol{list-style:decimal}.markdown-preview ol ol,.markdown-preview ul ol{list-style-type:lower-roman}.markdown-preview ol ol ol,.markdown-preview ol ul ol,.markdown-preview ul ol ol,.markdown-preview ul ul ol{list-style-type:lower-alpha}.markdown-preview .newpage,.markdown-preview .pagebreak{page-break-before:always}.markdown-preview pre.line-numbers{position:relative;padding-left:3.8em;counter-reset:linenumber}.markdown-preview pre.line-numbers>code{position:relative}.markdown-preview pre.line-numbers .line-numbers-rows{position:absolute;pointer-events:none;top:1em;font-size:100%;left:0;width:3em;letter-spacing:-1px;border-right:1px solid #999;-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none}.markdown-preview pre.line-numbers .line-numbers-rows>span{pointer-events:none;display:block;counter-increment:linenumber}.markdown-preview pre.line-numbers .line-numbers-rows>span:before{content:counter(linenumber);color:#999;display:block;padding-right:.8em;text-align:right}.markdown-preview .mathjax-exps .MathJax_Display{text-align:center!important}.markdown-preview:not([data-for=preview]) .code-chunk .code-chunk-btn-group{display:none}.markdown-preview:not([data-for=preview]) .code-chunk .status{display:none}.markdown-preview:not([data-for=preview]) .code-chunk .output-div{margin-bottom:16px}.markdown-preview .md-toc{padding:0}.markdown-preview .md-toc .md-toc-link-wrapper .md-toc-link{display:inline;padding:.25rem 0}.markdown-preview .md-toc .md-toc-link-wrapper .md-toc-link div,.markdown-preview .md-toc .md-toc-link-wrapper .md-toc-link p{display:inline}.markdown-preview .md-toc .md-toc-link-wrapper.highlighted .md-toc-link{font-weight:800}.scrollbar-style::-webkit-scrollbar{width:8px}.scrollbar-style::-webkit-scrollbar-track{border-radius:10px;background-color:transparent}.scrollbar-style::-webkit-scrollbar-thumb{border-radius:5px;background-color:rgba(150,150,150,.66);border:4px solid rgba(150,150,150,.66);background-clip:content-box}html body[for=html-export]:not([data-presentation-mode]){position:relative;width:100%;height:100%;top:0;left:0;margin:0;padding:0;overflow:auto}html body[for=html-export]:not([data-presentation-mode]) .markdown-preview{position:relative;top:0;min-height:100vh}@media screen and (min-width:914px){html body[for=html-export]:not([data-presentation-mode]) .markdown-preview{padding:2em calc(50% - 457px + 2em)}}@media screen and (max-width:914px){html body[for=html-export]:not([data-presentation-mode]) .markdown-preview{padding:2em}}@media screen and (max-width:450px){html body[for=html-export]:not([data-presentation-mode]) .markdown-preview{font-size:14px!important;padding:1em}}@media print{html body[for=html-export]:not([data-presentation-mode]) #sidebar-toc-btn{display:none}}html body[for=html-export]:not([data-presentation-mode]) #sidebar-toc-btn{position:fixed;bottom:8px;left:8px;font-size:28px;cursor:pointer;color:inherit;z-index:99;width:32px;text-align:center;opacity:.4}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] #sidebar-toc-btn{opacity:1}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc{position:fixed;top:0;left:0;width:300px;height:100%;padding:32px 0 48px 0;font-size:14px;box-shadow:0 0 4px rgba(150,150,150,.33);box-sizing:border-box;overflow:auto;background-color:inherit}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc::-webkit-scrollbar{width:8px}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc::-webkit-scrollbar-track{border-radius:10px;background-color:transparent}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc::-webkit-scrollbar-thumb{border-radius:5px;background-color:rgba(150,150,150,.66);border:4px solid rgba(150,150,150,.66);background-clip:content-box}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc a{text-decoration:none}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc{padding:0 16px}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper .md-toc-link{display:inline;padding:.25rem 0}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper .md-toc-link div,html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper .md-toc-link p{display:inline}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper.highlighted .md-toc-link{font-weight:800}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .markdown-preview{left:300px;width:calc(100% - 300px);padding:2em calc(50% - 457px - 300px / 2);margin:0;box-sizing:border-box}@media screen and (max-width:1274px){html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .markdown-preview{padding:2em}}@media screen and (max-width:450px){html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .markdown-preview{width:100%}}html body[for=html-export]:not([data-presentation-mode]):not([html-show-sidebar-toc]) .markdown-preview{left:50%;transform:translateX(-50%)}html body[for=html-export]:not([data-presentation-mode]):not([html-show-sidebar-toc]) .md-sidebar-toc{display:none}
+/* Please visit the URL below for more information: */
+/*   https://shd101wyy.github.io/markdown-preview-enhanced/#/customize-css */
+
+      </style>
+      <!-- The content below will be included at the end of the <head> element. --><script type="text/javascript">
+  document.addEventListener("DOMContentLoaded", function () {
+    // your code here
+  });
+</script></head><body for="html-export" data-presentation-mode="">
+    
+    
+      <div class="crossnote markdown-preview  " data-presentation-mode="">
+      
+    <div style="display:none;">
+<p><style>.reveal {
+  font-size: 32px;
+  /* for left aligned slides */
+}
+.reveal .f1 {
+  font-size: 2em;
+  font-weight: bold;
+}
+.reveal .f2 {
+  font-size: 1.5em;
+  font-weight: bold;
+}
+.reveal .f3 {
+  font-size: 1.2em;
+  font-weight: bold;
+}
+.reveal .f4 {
+  font-size: 1.2em;
+  font-weight: bold;
+}
+.reveal .f5 {
+  font-size: 1em;
+  font-weight: normal;
+}
+.reveal .f6 {
+  font-size: 0.8em;
+  font-weight: normal;
+}
+.reveal h1 {
+  font-size: 2em;
+  font-weight: bold;
+}
+.reveal h2 {
+  font-size: 1.5em;
+  font-weight: bold;
+}
+.reveal h3 {
+  font-size: 1.2em;
+  font-weight: bold;
+}
+.reveal h4 {
+  font-size: 1.2em;
+  font-weight: bold;
+}
+.reveal h5 {
+  font-size: 1em;
+  font-weight: normal;
+}
+.reveal h6 {
+  font-size: 0.8em;
+  font-weight: normal;
+}
+.reveal table {
+  font-size: 0.9em;
+}
+.reveal code {
+  font-size: 0.9em;
+}
+.reveal .katex-html {
+  font-size: 0.9em;
+}
+.reveal .katex-display {
+  font-size: 1.2em;
+}
+.reveal .n {
+  font-weight: normal;
+}
+.reveal .b {
+  font-weight: bold;
+}
+.reveal .red {
+  color: darkred;
+}
+.reveal .green {
+  color: darkgreen;
+}
+.reveal .blue {
+  color: darkblue;
+}
+.reveal .gray {
+  color: gray;
+}
+.reveal .black {
+  color: black;
+}
+.reveal .l {
+  text-align: left;
+}
+.reveal .c {
+  text-align: center;
+}
+.reveal .r {
+  text-align: right;
+}
+.reveal .cl {
+  text-align: left;
+  width: fit-content;
+  margin: auto;
+}
+.reveal .rl {
+  text-align: left;
+  width: fit-content;
+  margin-left: auto;
+}
+.reveal .H {
+  margin-bottom: 1lh;
+}
+.reveal .h {
+  margin-bottom: 0.5lh;
+}
+.reveal .q {
+  margin-bottom: 0.25lh;
+}
+.reveal .l0 {
+  margin-left: 0%!important;
+}
+.reveal .l1 {
+  margin-left: 8.333% !important;
+}
+.reveal .l2 {
+  margin-left: 16.667% !important;
+}
+.reveal .l3 {
+  margin-left: 25%!important;
+}
+.reveal .l4 {
+  margin-left: 33.333% !important;
+}
+.reveal .l5 {
+  margin-left: 41.667% !important;
+}
+.reveal .l6 {
+  margin-left: 50%!important;
+}
+.reveal .L {
+  display: block;
+  margin-right: auto;
+}
+.reveal .C {
+  display: block;
+  margin: auto;
+}
+.reveal .R {
+  display: block;
+  margin-left: auto;
+}
+.reveal .T {
+  display: inline-block;
+  margin-top: 0;
+  vertical-align: top;
+}
+.reveal .M {
+  display: inline-block;
+  margin-top: 0;
+  margin-bottom: 0;
+  vertical-align: middle;
+}
+.reveal .B {
+  display: inline-block;
+  margin-bottom: 0;
+  vertical-align: bottom;
+}
+.reveal .b0 {
+  margin-bottom: 0;
+}
+.reveal h1 {
+  translate: 0% 25%;
+}
+.reveal h2 {
+  padding-bottom: 0.3em;
+  line-height: 1.2;
+  border-color: gray;
+  border-bottom-width: 2px;
+  border-bottom-style: solid;
+  margin-bottom: 0.5em;
+}
+.reveal .slides section h1,
+.reveal .slides section h2,
+.reveal .slides section h3,
+.reveal .slides section h4,
+.reveal .slides section h5,
+.reveal .slides section h6 {
+  text-transform: none;
+}
+.reveal .slide pre {
+  padding: 0;
+  border-width: 0;
+  box-shadow: none;
+}
+.reveal .slide > pre {
+  max-height: 360px;
+  margin: auto;
+  margin-bottom: 0.5lh;
+}
+.reveal .slide pre code {
+  text-shadow: none;
+  white-space: pre-wrap;
+  font-size: 1em;
+}
+.reveal .columns {
+  display: flex;
+}
+.reveal .hide {
+  display: none;
+}
+.reveal h1,
+.reveal h2,
+.reveal h3,
+.reveal h5,
+.reveal h6 {
+  text-align: left;
+}
+.reveal h4 {
+  text-align: center;
+}
+.reveal section > p {
+  margin-left: 1em;
+  text-align: left;
+}
+.reveal section > ul,
+.reveal section > ol,
+.reveal section > dl {
+  display: block;
+  margin-left: 1em;
+  text-align: left;
+}
+.reveal section > ul li,
+.reveal section > ol li,
+.reveal section > dl li {
+  margin-bottom: 0.5rem;
+}
+.reveal .columns {
+  text-align: left;
+}
+</style></p>
+</div>
+    <div class="reveal">
+      <div class="slides">
+        <section lineno="12" class="slide " data-source-line="12" data-h="0" data-v="0"><h6 id="機会や日付">機会や日付 </h6>
+<h1 id="マークダウンによるbr簡素な発表資料の作成br作図編" class="r-stretch">マークダウンによる<br>簡素な発表資料の作成<br>作図編 </h1>
+<h6 id="もしかしたら少し長い所属名">もしかしたら少し長い所属名 </h6>
+<h5 id="発表者名">発表者名 </h5>
+</section><section lineno="18" class="slide " data-source-line="18" data-h="1" data-v="0"><h2 id="はじめに">はじめに </h2>
+<h3 id="目的">目的 </h3>
+<p>簡素な発表資料での図の作成と管理を簡単に<br>
+<br></p>
+<h3 id="手段">手段 </h3>
+<p><a href="https://code.visualstudio.com">Visual Studio Code (VS Code)</a> の拡張機能である<br>
+<a href="https://github.com/shd101wyy/vscode-markdown-preview-enhanced">Markdown Preview Enhanced (MPE)</a> の <a href="https://revealjs.com">reveal.js</a> の環境で<br>
+コードブロックによる作図と<br>
+コードチャンクで出力した図の取り込み<br>
+<br></p>
+<h3 id="成果物">成果物 </h3>
+<p>コードで描かれた図を含む簡素な発表資料（このファイル）</p>
+</section><section lineno="35" class="slide " data-source-line="35" data-h="2" data-v="0"><h2 id="mpe--revealjs-での作図">MPE + reveal.js での作図 </h2>
+<h3 id="コードブロックによる作図">コードブロックによる作図 </h3>
+<ul>
+<li>MPE は <a href="https://mermaid.ai/open-source/">Mermaid</a>, <a href="https://plantuml.com/ja/">PlantUML</a> など<a href="https://shd101wyy.github.io/markdown-preview-enhanced/#/ja-jp/diagrams">様々な作図ツール</a>に対応<br>
+<br></li>
+</ul>
+<h3 id="コードチャンクで出力した図の取り込み">コードチャンクで出力した図の取り込み </h3>
+<ul>
+<li>MPE の reveal.js はコードチャンクの出力を直接取り込めない</li>
+<li>外部ファイルを介せばコードチャンクの出力は取り込める</li>
+<li>コードチャンクで外部コマンドを実行しファイルに出力</li>
+<li>標準出力だけに対応するコマンドはラッパーでファイル出力</li>
+</ul>
+<h5 class="r-stretch"></h5>
+<h4 id="コードで図を描きマークダウンと一緒に管理">コードで図を描きマークダウンと一緒に管理 </h4>
+</section><section><section lineno="50" class="slide " data-source-line="50" data-h="3" data-v="0"><h2 id="mermaid">Mermaid </h2>
+<p><a href="https://mermaid.ai/open-source/">Mermaid</a> は主に定型の<a href="https://mermaid.ai/open-source/syntax/examples.html">様々な種類の作図</a>に対応</p>
+<h5 id="フローチャートの例" class="c">フローチャートの例 </h5>
+<div style="width:40%;" class="mermaid C">%%{init: {'theme': 'neutral', 'themeVariables': {'fontSize': '24px'}}}%%
+flowchart LR
+A[コードブロック] --&gt; Mermaid
+A --&gt; PlantUML
+B[コードチャンク] --&gt; gnuplot
+B --&gt; C[pikfit] --&gt; pikchr
+C --&gt; dpic
+</div><h5 id="-1" class="r-stretch"></h5>
+<h4 id="mermaid-は-mpe-での作図の第一選択">Mermaid は MPE での作図の第一選択 </h4>
+</section><section vertical="true" lineno="68" class="slide " data-source-line="68" data-h="3" data-v="1"><h2 id="mermaid-1">Mermaid </h2>
+<pre data-role="codeBlock" data-info="markdown" class="language-markdown markdown"><code><span class="token code"><span class="token punctuation">```</span><span class="token code-language">mermaid {style="width:40%;" .C}</span>
+<span class="token code-block language-mermaid"><span class="token comment">%%{init: {'theme': 'neutral', 'themeVariables': {'fontSize': '24px'}}}%%</span>
+<span class="token keyword keyword-flowchart">flowchart</span> LR
+A<span class="token text string">[コードブロック]</span> <span class="token arrow operator">--&gt;</span> Mermaid
+A <span class="token arrow operator">--&gt;</span> PlantUML
+B<span class="token text string">[コードチャンク]</span> <span class="token arrow operator">--&gt;</span> gnuplot
+B <span class="token arrow operator">--&gt;</span> C<span class="token text string">[pikfit]</span> <span class="token arrow operator">--&gt;</span> pikchr
+C <span class="token arrow operator">--&gt;</span> dpic</span>
+<span class="token punctuation">```</span></span>
+</code></pre><h5 id="-2" class="q"></h5>
+<ul>
+<li class="f6">テキストが MPE のプレビューでは見切れ、ブラウザでは表示される <!-- .f6 --></li>
+<li class="f6">Mermaid のコードチャンクを含む資料をブラウザで表示 (Open in Browser や Export &gt; HTML) する場合、フロントマターの viewDistance を総スライド枚数以上に設定し、表示後は戻す（戻さないとプレビューの更新時間が長い） <!-- .f6 --><pre data-role="codeBlock" data-info="yaml" class="language-yaml yaml"><code><span class="token punctuation">---</span> 
+<span class="token key atrule">presentation</span><span class="token punctuation">:</span>
+  <span class="token punctuation">...</span>
+  <span class="token key atrule">viewDistance</span><span class="token punctuation">:</span> <span class="token number">20</span> <span class="token comment"># increase the number of slides to load for mermaid.js [3]</span>
+<span class="token punctuation">---</span> 
+</code></pre></li>
+</ul>
+</section></section><section><section lineno="93" class="slide " data-source-line="93" data-h="4" data-v="0"><h2 id="plantuml">PlantUML </h2>
+<p><a href="https://plantuml.com/ja/">PlantUML</a> は主に定型の様々な種類の作図に対応 (Java が必要)</p>
+<h5 id="マインドマップの例" class="c">マインドマップの例 </h5>
+<p class="puml c"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentstyletype="text/css" data-diagram-type="MINDMAP" height="364.8px" preserveAspectRatio="none" style="width:409px;height:364px;" version="1.1" viewBox="0 0 409 364" width="409.2px" zoomAndPan="magnify"><defs></defs><g><rect fill="none" height="43.7859" rx="15" ry="15" style="stroke:#181818;stroke-width:1.8;" width="141.6" x="12" y="57.893"></rect><text fill="#000000" font-family="sans-serif" font-size="16.8" lengthAdjust="spacing" textLength="117.6" x="24" y="86.1352">コードブロック</text><rect fill="none" height="43.7859" rx="15" ry="15" style="stroke:#181818;stroke-width:1.8;" width="95.0965" x="213.6" y="24"></rect><text fill="#000000" font-family="sans-serif" font-size="16.8" lengthAdjust="spacing" textLength="71.0965" x="225.6" y="52.2422">Mermaid</text><path d="M153.6,79.7859 L165.6,79.7859 C183.6,79.7859 183.6,45.893 201.6,45.893 L213.6,45.893" fill="none" style="stroke:#181818;stroke-width:1.2;"></path><rect fill="none" height="43.7859" rx="15" ry="15" style="stroke:#181818;stroke-width:1.8;" width="99.198" x="213.6" y="91.7859"></rect><text fill="#000000" font-family="sans-serif" font-size="16.8" lengthAdjust="spacing" textLength="75.198" x="225.6" y="120.0281">PlantUML</text><path d="M153.6,79.7859 L165.6,79.7859 C183.6,79.7859 183.6,113.6789 201.6,113.6789 L213.6,113.6789" fill="none" style="stroke:#181818;stroke-width:1.2;"></path><rect fill="none" height="43.7859" rx="15" ry="15" style="stroke:#181818;stroke-width:1.8;" width="141.6" x="12" y="227.3578"></rect><text fill="#000000" font-family="sans-serif" font-size="16.8" lengthAdjust="spacing" textLength="117.6" x="24" y="255.6">コードチャンク</text><rect fill="none" height="43.7859" rx="15" ry="15" style="stroke:#181818;stroke-width:1.8;" width="87.3609" x="213.6" y="159.5719"></rect><text fill="#000000" font-family="sans-serif" font-size="16.8" lengthAdjust="spacing" textLength="63.3609" x="225.6" y="187.8141">gnuplot</text><path d="M153.6,249.2508 L165.6,249.2508 C183.6,249.2508 183.6,181.4648 201.6,181.4648 L213.6,181.4648" fill="none" style="stroke:#181818;stroke-width:1.2;"></path><text fill="#000000" font-family="sans-serif" font-size="16.8" lengthAdjust="spacing" textLength="42.566" x="217.2" y="289.493">pikfit</text><rect fill="none" height="43.7859" rx="15" ry="15" style="stroke:#181818;stroke-width:1.8;" width="75.1547" x="319.766" y="227.3578"></rect><text fill="#000000" font-family="sans-serif" font-size="16.8" lengthAdjust="spacing" textLength="51.1547" x="331.766" y="255.6">pikchr</text><path d="M259.766,283.1438 L271.766,283.1438 C289.766,283.1438 289.766,249.2508 307.766,249.2508 L319.766,249.2508" fill="none" style="stroke:#181818;stroke-width:1.2;"></path><rect fill="none" height="43.7859" rx="15" ry="15" style="stroke:#181818;stroke-width:1.8;" width="58.609" x="319.766" y="295.1438"></rect><text fill="#000000" font-family="sans-serif" font-size="16.8" lengthAdjust="spacing" textLength="34.609" x="331.766" y="323.3859">dpic</text><path d="M259.766,283.1438 L271.766,283.1438 C289.766,283.1438 289.766,317.0367 307.766,317.0367 L319.766,317.0367" fill="none" style="stroke:#181818;stroke-width:1.2;"></path><path d="M153.6,249.2508 L165.6,249.2508 C183.6,249.2508 183.6,283.1438 201.6,283.1438 L213.6,283.1438" fill="none" style="stroke:#181818;stroke-width:1.2;"></path><!--?plantuml-src LSuX3i8m581XtrDKJmoOG2ra0SiI39eqRHdDkhPfEq48WZt51RW0cY1ckSsx21kPmNtY5tyH8lEnKKOqp94ynBEMA-AjZVH2rupNbRUj4HkhhQVHCnCSyz94UYNvRAe3PrhIHPgHX6BN8tmGxWWFX1S2OFScIK9BwHkcnCYTPYRko-r_VaDu8lHJNfdMQHi77gXJzL6DJ4Roa_zHECL98OVnQPuC1_DicMPV?--></g></svg></p><h5 id="-3" class="r-stretch"></h5>
+<h4 id="plantuml-では図の要素の細かな調整が可能">PlantUML では図の要素の細かな調整が可能 </h4>
+</section><section vertical="true" lineno="118" class="slide " data-source-line="118" data-h="4" data-v="1"><h2 id="plantuml-1">PlantUML </h2>
+<pre data-role="codeBlock" data-info="markdown" class="language-markdown markdown"><code><span class="token code"><span class="token punctuation">```</span><span class="token code-language">puml {.c}</span>
+<span class="token code-block language-puml">@startmindmap
+&lt;style&gt;
+root { BackgroundColor transparent }
+&lt;/style&gt;
+scale 1.2
+* コードブロック
+** Mermaid
+** PlantUML
+* コードチャンク
+** gnuplot
+** pikfit
+*** pikchr
+*** dpic
+@endmindmap</span>
+<span class="token punctuation">```</span></span>
+</code></pre><ul>
+<li>MPE で Plantuml Jar Path / Plantuml Server の設定が必要</li>
+<li>透明な背景色はテーマに合わせやすい</li>
+<li>図の大きさは scale で調整、中央揃えは <code>.c</code> （<code>.C</code> ではない）</li>
+</ul>
+</section></section><section><section lineno="143" class="slide " data-source-line="143" data-h="5" data-v="0"><h2 id="gnuplot">gnuplot </h2>
+<p><a href="http://www.gnuplot.info">gnuplot</a> は関数とデータの重ね合わせや 3D プロットに対応</p>
+<h5 id="関数-sin-x-のプロット例" class="c">関数 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>sin</mi><mo>⁡</mo><mi>x</mi></mrow><annotation encoding="application/x-tex">\sin x</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6679em;"></span><span class="mop">sin</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">x</span></span></span></span> のプロット例 </h5>
+<div class="code-chunk" data-id="code-chunk-id-0" data-cmd="gnuplot"><div class="input-div"><pre data-role="codeBlock" data-info="tcl {code_chunk_offset=0, cmd=gnuplot .hide}" class="language-tcl tcl hide"><code><span class="token keyword keyword-set">set</span> <span class="token variable">term</span> svg size 600, 480 dynamic fontscale 2
+<span class="token keyword keyword-set">set</span> <span class="token variable">output</span> <span class="token string">"gnuplot.svg"</span>
+<span class="token keyword keyword-unset">unset</span> key
+<span class="token keyword keyword-set">set</span> <span class="token variable">tic</span> out nomirror
+plot sin<span class="token punctuation">(</span>x<span class="token punctuation">)</span>
+</code></pre><div class="code-chunk-btn-group"><div class="run-btn btn btn-xs btn-primary"><span>▶︎</span></div><div class="run-all-btn btn btn-xs btn-primary">all</div></div><div class="status">running...</div></div><div class="output-div"></div></div><p><img src="data:image/svg+xml;charset=utf-8;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiICBzdGFuZGFsb25lPSJubyI/Pgo8c3ZnIAogdmlld0JveD0iMCAwIDYwMCA0ODAiCiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciCiB4bWxuczp4bGluaz0iaHR0cDovL3d3dy53My5vcmcvMTk5OS94bGluayIKPgoKPHRpdGxlPkdudXBsb3Q8L3RpdGxlPgo8ZGVzYz5Qcm9kdWNlZCBieSBHTlVQTE9UIDYuMCBwYXRjaGxldmVsIDQgPC9kZXNjPgoKPGcgaWQ9ImdudXBsb3RfY2FudmFzIj4KCjxyZWN0IHg9IjAiIHk9IjAiIHdpZHRoPSI2MDAiIGhlaWdodD0iNDgwIiBmaWxsPSJub25lIi8+CjxkZWZzPgoKCTxjaXJjbGUgaWQ9J2dwRG90JyByPScwLjUnIHN0cm9rZS13aWR0aD0nMC41JyBzdHJva2U9J2N1cnJlbnRDb2xvcicvPgoJPHBhdGggaWQ9J2dwUHQwJyBzdHJva2Utd2lkdGg9JzAuMjIyJyBzdHJva2U9J2N1cnJlbnRDb2xvcicgZD0nTS0xLDAgaDIgTTAsLTEgdjInLz4KCTxwYXRoIGlkPSdncFB0MScgc3Ryb2tlLXdpZHRoPScwLjIyMicgc3Ryb2tlPSdjdXJyZW50Q29sb3InIGQ9J00tMSwtMSBMMSwxIE0xLC0xIEwtMSwxJy8+Cgk8cGF0aCBpZD0nZ3BQdDInIHN0cm9rZS13aWR0aD0nMC4yMjInIHN0cm9rZT0nY3VycmVudENvbG9yJyBkPSdNLTEsMCBMMSwwIE0wLC0xIEwwLDEgTS0xLC0xIEwxLDEgTS0xLDEgTDEsLTEnLz4KCTxyZWN0IGlkPSdncFB0Mycgc3Ryb2tlLXdpZHRoPScwLjIyMicgc3Ryb2tlPSdjdXJyZW50Q29sb3InIHg9Jy0xJyB5PSctMScgd2lkdGg9JzInIGhlaWdodD0nMicvPgoJPHJlY3QgaWQ9J2dwUHQ0JyBzdHJva2Utd2lkdGg9JzAuMjIyJyBzdHJva2U9J2N1cnJlbnRDb2xvcicgZmlsbD0nY3VycmVudENvbG9yJyB4PSctMScgeT0nLTEnIHdpZHRoPScyJyBoZWlnaHQ9JzInLz4KCTxjaXJjbGUgaWQ9J2dwUHQ1JyBzdHJva2Utd2lkdGg9JzAuMjIyJyBzdHJva2U9J2N1cnJlbnRDb2xvcicgY3g9JzAnIGN5PScwJyByPScxJy8+Cgk8dXNlIHhsaW5rOmhyZWY9JyNncFB0NScgaWQ9J2dwUHQ2JyBmaWxsPSdjdXJyZW50Q29sb3InIHN0cm9rZT0nbm9uZScvPgoJPHBhdGggaWQ9J2dwUHQ3JyBzdHJva2Utd2lkdGg9JzAuMjIyJyBzdHJva2U9J2N1cnJlbnRDb2xvcicgZD0nTTAsLTEuMzMgTC0xLjMzLDAuNjcgTDEuMzMsMC42NyB6Jy8+Cgk8dXNlIHhsaW5rOmhyZWY9JyNncFB0NycgaWQ9J2dwUHQ4JyBmaWxsPSdjdXJyZW50Q29sb3InIHN0cm9rZT0nbm9uZScvPgoJPHVzZSB4bGluazpocmVmPScjZ3BQdDcnIGlkPSdncFB0OScgc3Ryb2tlPSdjdXJyZW50Q29sb3InIHRyYW5zZm9ybT0ncm90YXRlKDE4MCknLz4KCTx1c2UgeGxpbms6aHJlZj0nI2dwUHQ5JyBpZD0nZ3BQdDEwJyBmaWxsPSdjdXJyZW50Q29sb3InIHN0cm9rZT0nbm9uZScvPgoJPHVzZSB4bGluazpocmVmPScjZ3BQdDMnIGlkPSdncFB0MTEnIHN0cm9rZT0nY3VycmVudENvbG9yJyB0cmFuc2Zvcm09J3JvdGF0ZSg0NSknLz4KCTx1c2UgeGxpbms6aHJlZj0nI2dwUHQxMScgaWQ9J2dwUHQxMicgZmlsbD0nY3VycmVudENvbG9yJyBzdHJva2U9J25vbmUnLz4KCTxwYXRoIGlkPSdncFB0MTMnIHN0cm9rZS13aWR0aD0nMC4yMjInIHN0cm9rZT0nY3VycmVudENvbG9yJyBkPSdNMCwxLjMzMCBMMS4yNjUsMC40MTEgTDAuNzgyLC0xLjA2NyBMLTAuNzgyLC0xLjA3NiBMLTEuMjY1LDAuNDExIHonLz4KCTx1c2UgeGxpbms6aHJlZj0nI2dwUHQxMycgaWQ9J2dwUHQxNCcgZmlsbD0nY3VycmVudENvbG9yJyBzdHJva2U9J25vbmUnLz4KCTxmaWx0ZXIgaWQ9J3RleHRib3gnIGZpbHRlclVuaXRzPSdvYmplY3RCb3VuZGluZ0JveCcgeD0nMCcgeT0nMCcgaGVpZ2h0PScxJyB3aWR0aD0nMSc+CgkgIDxmZUZsb29kIGZsb29kLWNvbG9yPSd3aGl0ZScgZmxvb2Qtb3BhY2l0eT0nMScgcmVzdWx0PSdiZ25kJy8+CgkgIDxmZUNvbXBvc2l0ZSBpbj0nU291cmNlR3JhcGhpYycgaW4yPSdiZ25kJyBvcGVyYXRvcj0nYXRvcCcvPgoJPC9maWx0ZXI+Cgk8ZmlsdGVyIGlkPSdncmV5Ym94JyBmaWx0ZXJVbml0cz0nb2JqZWN0Qm91bmRpbmdCb3gnIHg9JzAnIHk9JzAnIGhlaWdodD0nMScgd2lkdGg9JzEnPgoJICA8ZmVGbG9vZCBmbG9vZC1jb2xvcj0nbGlnaHRncmV5JyBmbG9vZC1vcGFjaXR5PScxJyByZXN1bHQ9J2dyZXknLz4KCSAgPGZlQ29tcG9zaXRlIGluPSdTb3VyY2VHcmFwaGljJyBpbjI9J2dyZXknIG9wZXJhdG9yPSdhdG9wJy8+Cgk8L2ZpbHRlcj4KPC9kZWZzPgo8ZyBmaWxsPSJub25lIiBjb2xvcj0id2hpdGUiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjEuMDAiIHN0cm9rZS1saW5lY2FwPSJidXR0IiBzdHJva2UtbGluZWpvaW49Im1pdGVyIj4KPC9nPgo8ZyBmaWxsPSJub25lIiBjb2xvcj0iYmxhY2siIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjEuMDAiIHN0cm9rZS1saW5lY2FwPSJidXR0IiBzdHJva2UtbGluZWpvaW49Im1pdGVyIj4KCTxwYXRoIHN0cm9rZT0nYmxhY2snICBkPSdNNjMuNTMsNDM1LjAwIEw1NC41Myw0MzUuMDAgICcvPgk8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg0Ni4xNCw0MzguOTApIiBzdHJva2U9Im5vbmUiIGZpbGw9ImJsYWNrIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMjQuMDAiICB0ZXh0LWFuY2hvcj0iZW5kIj4KCQk8dGV4dD48dHNwYW4gZm9udC1mYW1pbHk9IkFyaWFsIiA+LTE8L3RzcGFuPjwvdGV4dD4KCTwvZz4KPC9nPgo8ZyBmaWxsPSJub25lIiBjb2xvcj0iYmxhY2siIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjEuMDAiIHN0cm9rZS1saW5lY2FwPSJidXR0IiBzdHJva2UtbGluZWpvaW49Im1pdGVyIj4KCTxwYXRoIHN0cm9rZT0nYmxhY2snICBkPSdNNjMuNTMsMzkzLjMwIEw1NC41MywzOTMuMzAgICcvPgk8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg0Ni4xNCwzOTcuMjApIiBzdHJva2U9Im5vbmUiIGZpbGw9ImJsYWNrIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMjQuMDAiICB0ZXh0LWFuY2hvcj0iZW5kIj4KCQk8dGV4dD48dHNwYW4gZm9udC1mYW1pbHk9IkFyaWFsIiA+LTAuODwvdHNwYW4+PC90ZXh0PgoJPC9nPgo8L2c+CjxnIGZpbGw9Im5vbmUiIGNvbG9yPSJibGFjayIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iMS4wMCIgc3Ryb2tlLWxpbmVjYXA9ImJ1dHQiIHN0cm9rZS1saW5lam9pbj0ibWl0ZXIiPgoJPHBhdGggc3Ryb2tlPSdibGFjaycgIGQ9J002My41MywzNTEuNjAgTDU0LjUzLDM1MS42MCAgJy8+CTxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDQ2LjE0LDM1NS41MCkiIHN0cm9rZT0ibm9uZSIgZmlsbD0iYmxhY2siIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIyNC4wMCIgIHRleHQtYW5jaG9yPSJlbmQiPgoJCTx0ZXh0Pjx0c3BhbiBmb250LWZhbWlseT0iQXJpYWwiID4tMC42PC90c3Bhbj48L3RleHQ+Cgk8L2c+CjwvZz4KPGcgZmlsbD0ibm9uZSIgY29sb3I9ImJsYWNrIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIxLjAwIiBzdHJva2UtbGluZWNhcD0iYnV0dCIgc3Ryb2tlLWxpbmVqb2luPSJtaXRlciI+Cgk8cGF0aCBzdHJva2U9J2JsYWNrJyAgZD0nTTYzLjUzLDMwOS45MCBMNTQuNTMsMzA5LjkwICAnLz4JPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNDYuMTQsMzEzLjgwKSIgc3Ryb2tlPSJub25lIiBmaWxsPSJibGFjayIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjI0LjAwIiAgdGV4dC1hbmNob3I9ImVuZCI+CgkJPHRleHQ+PHRzcGFuIGZvbnQtZmFtaWx5PSJBcmlhbCIgPi0wLjQ8L3RzcGFuPjwvdGV4dD4KCTwvZz4KPC9nPgo8ZyBmaWxsPSJub25lIiBjb2xvcj0iYmxhY2siIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjEuMDAiIHN0cm9rZS1saW5lY2FwPSJidXR0IiBzdHJva2UtbGluZWpvaW49Im1pdGVyIj4KCTxwYXRoIHN0cm9rZT0nYmxhY2snICBkPSdNNjMuNTMsMjY4LjIwIEw1NC41MywyNjguMjAgICcvPgk8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg0Ni4xNCwyNzIuMTApIiBzdHJva2U9Im5vbmUiIGZpbGw9ImJsYWNrIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMjQuMDAiICB0ZXh0LWFuY2hvcj0iZW5kIj4KCQk8dGV4dD48dHNwYW4gZm9udC1mYW1pbHk9IkFyaWFsIiA+LTAuMjwvdHNwYW4+PC90ZXh0PgoJPC9nPgo8L2c+CjxnIGZpbGw9Im5vbmUiIGNvbG9yPSJibGFjayIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iMS4wMCIgc3Ryb2tlLWxpbmVjYXA9ImJ1dHQiIHN0cm9rZS1saW5lam9pbj0ibWl0ZXIiPgoJPHBhdGggc3Ryb2tlPSdibGFjaycgIGQ9J002My41MywyMjYuNTAgTDU0LjUzLDIyNi41MCAgJy8+CTxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDQ2LjE0LDIzMC40MCkiIHN0cm9rZT0ibm9uZSIgZmlsbD0iYmxhY2siIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIyNC4wMCIgIHRleHQtYW5jaG9yPSJlbmQiPgoJCTx0ZXh0Pjx0c3BhbiBmb250LWZhbWlseT0iQXJpYWwiID4gMDwvdHNwYW4+PC90ZXh0PgoJPC9nPgo8L2c+CjxnIGZpbGw9Im5vbmUiIGNvbG9yPSJibGFjayIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iMS4wMCIgc3Ryb2tlLWxpbmVjYXA9ImJ1dHQiIHN0cm9rZS1saW5lam9pbj0ibWl0ZXIiPgoJPHBhdGggc3Ryb2tlPSdibGFjaycgIGQ9J002My41MywxODQuODEgTDU0LjUzLDE4NC44MSAgJy8+CTxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDQ2LjE0LDE4OC43MSkiIHN0cm9rZT0ibm9uZSIgZmlsbD0iYmxhY2siIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIyNC4wMCIgIHRleHQtYW5jaG9yPSJlbmQiPgoJCTx0ZXh0Pjx0c3BhbiBmb250LWZhbWlseT0iQXJpYWwiID4gMC4yPC90c3Bhbj48L3RleHQ+Cgk8L2c+CjwvZz4KPGcgZmlsbD0ibm9uZSIgY29sb3I9ImJsYWNrIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIxLjAwIiBzdHJva2UtbGluZWNhcD0iYnV0dCIgc3Ryb2tlLWxpbmVqb2luPSJtaXRlciI+Cgk8cGF0aCBzdHJva2U9J2JsYWNrJyAgZD0nTTYzLjUzLDE0My4xMSBMNTQuNTMsMTQzLjExICAnLz4JPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNDYuMTQsMTQ3LjAxKSIgc3Ryb2tlPSJub25lIiBmaWxsPSJibGFjayIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjI0LjAwIiAgdGV4dC1hbmNob3I9ImVuZCI+CgkJPHRleHQ+PHRzcGFuIGZvbnQtZmFtaWx5PSJBcmlhbCIgPiAwLjQ8L3RzcGFuPjwvdGV4dD4KCTwvZz4KPC9nPgo8ZyBmaWxsPSJub25lIiBjb2xvcj0iYmxhY2siIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjEuMDAiIHN0cm9rZS1saW5lY2FwPSJidXR0IiBzdHJva2UtbGluZWpvaW49Im1pdGVyIj4KCTxwYXRoIHN0cm9rZT0nYmxhY2snICBkPSdNNjMuNTMsMTAxLjQxIEw1NC41MywxMDEuNDEgICcvPgk8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg0Ni4xNCwxMDUuMzEpIiBzdHJva2U9Im5vbmUiIGZpbGw9ImJsYWNrIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMjQuMDAiICB0ZXh0LWFuY2hvcj0iZW5kIj4KCQk8dGV4dD48dHNwYW4gZm9udC1mYW1pbHk9IkFyaWFsIiA+IDAuNjwvdHNwYW4+PC90ZXh0PgoJPC9nPgo8L2c+CjxnIGZpbGw9Im5vbmUiIGNvbG9yPSJibGFjayIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iMS4wMCIgc3Ryb2tlLWxpbmVjYXA9ImJ1dHQiIHN0cm9rZS1saW5lam9pbj0ibWl0ZXIiPgoJPHBhdGggc3Ryb2tlPSdibGFjaycgIGQ9J002My41Myw1OS43MSBMNTQuNTMsNTkuNzEgICcvPgk8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg0Ni4xNCw2My42MSkiIHN0cm9rZT0ibm9uZSIgZmlsbD0iYmxhY2siIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIyNC4wMCIgIHRleHQtYW5jaG9yPSJlbmQiPgoJCTx0ZXh0Pjx0c3BhbiBmb250LWZhbWlseT0iQXJpYWwiID4gMC44PC90c3Bhbj48L3RleHQ+Cgk8L2c+CjwvZz4KPGcgZmlsbD0ibm9uZSIgY29sb3I9ImJsYWNrIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIxLjAwIiBzdHJva2UtbGluZWNhcD0iYnV0dCIgc3Ryb2tlLWxpbmVqb2luPSJtaXRlciI+Cgk8cGF0aCBzdHJva2U9J2JsYWNrJyAgZD0nTTYzLjUzLDE4LjAxIEw1NC41MywxOC4wMSAgJy8+CTxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDQ2LjE0LDIxLjkxKSIgc3Ryb2tlPSJub25lIiBmaWxsPSJibGFjayIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjI0LjAwIiAgdGV4dC1hbmNob3I9ImVuZCI+CgkJPHRleHQ+PHRzcGFuIGZvbnQtZmFtaWx5PSJBcmlhbCIgPiAxPC90c3Bhbj48L3RleHQ+Cgk8L2c+CjwvZz4KPGcgZmlsbD0ibm9uZSIgY29sb3I9ImJsYWNrIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIxLjAwIiBzdHJva2UtbGluZWNhcD0iYnV0dCIgc3Ryb2tlLWxpbmVqb2luPSJtaXRlciI+Cgk8cGF0aCBzdHJva2U9J2JsYWNrJyAgZD0nTTYzLjUzLDQzNS4wMCBMNjMuNTMsNDQ0LjAwICAnLz4JPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNjMuNTMsNDY1LjkwKSIgc3Ryb2tlPSJub25lIiBmaWxsPSJibGFjayIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjI0LjAwIiAgdGV4dC1hbmNob3I9Im1pZGRsZSI+CgkJPHRleHQ+PHRzcGFuIGZvbnQtZmFtaWx5PSJBcmlhbCIgPi0xMDwvdHNwYW4+PC90ZXh0PgoJPC9nPgo8L2c+CjxnIGZpbGw9Im5vbmUiIGNvbG9yPSJibGFjayIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iMS4wMCIgc3Ryb2tlLWxpbmVjYXA9ImJ1dHQiIHN0cm9rZS1saW5lam9pbj0ibWl0ZXIiPgoJPHBhdGggc3Ryb2tlPSdibGFjaycgIGQ9J00xOTEuMzUsNDM1LjAwIEwxOTEuMzUsNDQ0LjAwICAnLz4JPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTkxLjM1LDQ2NS45MCkiIHN0cm9rZT0ibm9uZSIgZmlsbD0iYmxhY2siIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIyNC4wMCIgIHRleHQtYW5jaG9yPSJtaWRkbGUiPgoJCTx0ZXh0Pjx0c3BhbiBmb250LWZhbWlseT0iQXJpYWwiID4tNTwvdHNwYW4+PC90ZXh0PgoJPC9nPgo8L2c+CjxnIGZpbGw9Im5vbmUiIGNvbG9yPSJibGFjayIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iMS4wMCIgc3Ryb2tlLWxpbmVjYXA9ImJ1dHQiIHN0cm9rZS1saW5lam9pbj0ibWl0ZXIiPgoJPHBhdGggc3Ryb2tlPSdibGFjaycgIGQ9J00zMTkuMTgsNDM1LjAwIEwzMTkuMTgsNDQ0LjAwICAnLz4JPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMzE5LjE4LDQ2NS45MCkiIHN0cm9rZT0ibm9uZSIgZmlsbD0iYmxhY2siIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIyNC4wMCIgIHRleHQtYW5jaG9yPSJtaWRkbGUiPgoJCTx0ZXh0Pjx0c3BhbiBmb250LWZhbWlseT0iQXJpYWwiID4gMDwvdHNwYW4+PC90ZXh0PgoJPC9nPgo8L2c+CjxnIGZpbGw9Im5vbmUiIGNvbG9yPSJibGFjayIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iMS4wMCIgc3Ryb2tlLWxpbmVjYXA9ImJ1dHQiIHN0cm9rZS1saW5lam9pbj0ibWl0ZXIiPgoJPHBhdGggc3Ryb2tlPSdibGFjaycgIGQ9J000NDcuMDAsNDM1LjAwIEw0NDcuMDAsNDQ0LjAwICAnLz4JPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNDQ3LjAwLDQ2NS45MCkiIHN0cm9rZT0ibm9uZSIgZmlsbD0iYmxhY2siIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIyNC4wMCIgIHRleHQtYW5jaG9yPSJtaWRkbGUiPgoJCTx0ZXh0Pjx0c3BhbiBmb250LWZhbWlseT0iQXJpYWwiID4gNTwvdHNwYW4+PC90ZXh0PgoJPC9nPgo8L2c+CjxnIGZpbGw9Im5vbmUiIGNvbG9yPSJibGFjayIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iMS4wMCIgc3Ryb2tlLWxpbmVjYXA9ImJ1dHQiIHN0cm9rZS1saW5lam9pbj0ibWl0ZXIiPgoJPHBhdGggc3Ryb2tlPSdibGFjaycgIGQ9J001NzQuODIsNDM1LjAwIEw1NzQuODIsNDQ0LjAwICAnLz4JPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNTc0LjgyLDQ2NS45MCkiIHN0cm9rZT0ibm9uZSIgZmlsbD0iYmxhY2siIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIyNC4wMCIgIHRleHQtYW5jaG9yPSJtaWRkbGUiPgoJCTx0ZXh0Pjx0c3BhbiBmb250LWZhbWlseT0iQXJpYWwiID4gMTA8L3RzcGFuPjwvdGV4dD4KCTwvZz4KPC9nPgo8ZyBmaWxsPSJub25lIiBjb2xvcj0iYmxhY2siIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjEuMDAiIHN0cm9rZS1saW5lY2FwPSJidXR0IiBzdHJva2UtbGluZWpvaW49Im1pdGVyIj4KPC9nPgo8ZyBmaWxsPSJub25lIiBjb2xvcj0iYmxhY2siIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjEuMDAiIHN0cm9rZS1saW5lY2FwPSJidXR0IiBzdHJva2UtbGluZWpvaW49Im1pdGVyIj4KCTxwYXRoIHN0cm9rZT0nYmxhY2snICBkPSdNNjMuNTMsMTguMDEgTDYzLjUzLDQzNS4wMCBMNTc0LjgyLDQzNS4wMCBMNTc0LjgyLDE4LjAxIEw2My41MywxOC4wMSBaICAnLz48L2c+CjxnIGZpbGw9Im5vbmUiIGNvbG9yPSJibGFjayIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iMS4wMCIgc3Ryb2tlLWxpbmVjYXA9ImJ1dHQiIHN0cm9rZS1saW5lam9pbj0ibWl0ZXIiPgo8L2c+Cgk8ZyBpZD0iZ251cGxvdF9wbG90XzEiID48dGl0bGU+c2luKHgpPC90aXRsZT4KPGcgZmlsbD0ibm9uZSIgY29sb3I9ImJsYWNrIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIxLjAwIiBzdHJva2UtbGluZWNhcD0iYnV0dCIgc3Ryb2tlLWxpbmVqb2luPSJtaXRlciI+Cgk8cGF0aCBzdHJva2U9J3JnYigxNDgsICAgMCwgMjExKScgIGQ9J002My41MywxMTMuMDggTDY4LjY5LDE1MC40OSBMNzMuODYsMTkwLjk5IEw3OS4wMiwyMzIuOTMgTDg0LjE5LDI3NC42MiBMODkuMzUsMzE0LjM0IEw5NC41MiwzNTAuNTAgTDk5LjY4LDM4MS42MQoJCUwxMDQuODUsNDA2LjQxIEwxMTAuMDEsNDIzLjkwIEwxMTUuMTgsNDMzLjM1IEwxMjAuMzQsNDM0LjM5IEwxMjUuNTAsNDI2Ljk4IEwxMzAuNjcsNDExLjQyIEwxMzUuODMsMzg4LjMzIEwxNDEuMDAsMzU4LjY2CgkJTDE0Ni4xNiwzMjMuNjEgTDE1MS4zMywyODQuNjIgTDE1Ni40OSwyNDMuMjYgTDE2MS42NiwyMDEuMjIgTDE2Ni44MiwxNjAuMjEgTDE3MS45OSwxMjEuODkgTDE3Ny4xNSw4Ny44MyBMMTgyLjMxLDU5LjQxCgkJTDE4Ny40OCwzNy43OSBMMTkyLjY0LDIzLjg0IEwxOTcuODEsMTguMTQgTDIwMi45NywyMC45MSBMMjA4LjE0LDMyLjA0IEwyMTMuMzAsNTEuMDggTDIxOC40Nyw3Ny4yNiBMMjIzLjYzLDEwOS41MQoJCUwyMjguODAsMTQ2LjUxIEwyMzMuOTYsMTg2Ljc3IEwyMzkuMTIsMjI4LjY1IEwyNDQuMjksMjcwLjQ0IEwyNDkuNDUsMzEwLjQ0IEwyNTQuNjIsMzQ3LjAzIEwyNTkuNzgsMzc4LjcxIEwyNjQuOTUsNDA0LjIxCgkJTDI3MC4xMSw0MjIuNDcgTDI3NS4yOCw0MzIuNzcgTDI4MC40NCw0MzQuNjggTDI4NS42MSw0MjguMTIgTDI5MC43Nyw0MTMuMzYgTDI5NS45MywzOTEuMDAgTDMwMS4xMCwzNjEuOTUgTDMwNi4yNiwzMjcuMzkKCQlMMzExLjQzLDI4OC43MiBMMzE2LjU5LDI0Ny41MyBMMzIxLjc2LDIwNS40OCBMMzI2LjkyLDE2NC4yOSBMMzMyLjA5LDEyNS42MiBMMzM3LjI1LDkxLjA2IEwzNDIuNDIsNjIuMDEgTDM0Ny41OCwzOS42NQoJCUwzNTIuNzQsMjQuODkgTDM1Ny45MSwxOC4zMyBMMzYzLjA3LDIwLjI0IEwzNjguMjQsMzAuNTQgTDM3My40MCw0OC44MCBMMzc4LjU3LDc0LjMwIEwzODMuNzMsMTA1Ljk4IEwzODguOTAsMTQyLjU3CgkJTDM5NC4wNiwxODIuNTcgTDM5OS4yMywyMjQuMzYgTDQwNC4zOSwyNjYuMjQgTDQwOS41NSwzMDYuNTAgTDQxNC43MiwzNDMuNTAgTDQxOS44OCwzNzUuNzUgTDQyNS4wNSw0MDEuOTMgTDQzMC4yMSw0MjAuOTcKCQlMNDM1LjM4LDQzMi4xMCBMNDQwLjU0LDQzNC44NyBMNDQ1LjcxLDQyOS4xNyBMNDUwLjg3LDQxNS4yMiBMNDU2LjA0LDM5My42MCBMNDYxLjIwLDM2NS4xOCBMNDY2LjM2LDMzMS4xMiBMNDcxLjUzLDI5Mi44MAoJCUw0NzYuNjksMjUxLjc5IEw0ODEuODYsMjA5Ljc1IEw0ODcuMDIsMTY4LjM5IEw0OTIuMTksMTI5LjQwIEw0OTcuMzUsOTQuMzUgTDUwMi41Miw2NC42OCBMNTA3LjY4LDQxLjU5IEw1MTIuODUsMjYuMDMKCQlMNTE4LjAxLDE4LjYyIEw1MjMuMTcsMTkuNjYgTDUyOC4zNCwyOS4xMSBMNTMzLjUwLDQ2LjYwIEw1MzguNjcsNzEuNDAgTDU0My44MywxMDIuNTEgTDU0OS4wMCwxMzguNjcgTDU1NC4xNiwxNzguMzkKCQlMNTU5LjMzLDIyMC4wOCBMNTY0LjQ5LDI2Mi4wMiBMNTY5LjY2LDMwMi41MiBMNTc0LjgyLDMzOS45MyAgJy8+PC9nPgoJPC9nPgo8ZyBmaWxsPSJub25lIiBjb2xvcj0id2hpdGUiIHN0cm9rZT0icmdiKDE0OCwgICAwLCAyMTEpIiBzdHJva2Utd2lkdGg9IjIuMDAiIHN0cm9rZS1saW5lY2FwPSJidXR0IiBzdHJva2UtbGluZWpvaW49Im1pdGVyIj4KPC9nPgo8ZyBmaWxsPSJub25lIiBjb2xvcj0iYmxhY2siIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjIuMDAiIHN0cm9rZS1saW5lY2FwPSJidXR0IiBzdHJva2UtbGluZWpvaW49Im1pdGVyIj4KPC9nPgo8ZyBmaWxsPSJub25lIiBjb2xvcj0iYmxhY2siIHN0cm9rZT0iYmxhY2siIHN0cm9rZS13aWR0aD0iMS4wMCIgc3Ryb2tlLWxpbmVjYXA9ImJ1dHQiIHN0cm9rZS1saW5lam9pbj0ibWl0ZXIiPgo8L2c+CjxnIGZpbGw9Im5vbmUiIGNvbG9yPSJibGFjayIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iMS4wMCIgc3Ryb2tlLWxpbmVjYXA9ImJ1dHQiIHN0cm9rZS1saW5lam9pbj0ibWl0ZXIiPgoJPHBhdGggc3Ryb2tlPSdibGFjaycgIGQ9J002My41MywxOC4wMSBMNjMuNTMsNDM1LjAwIEw1NzQuODIsNDM1LjAwIEw1NzQuODIsMTguMDEgTDYzLjUzLDE4LjAxIFogICcvPjwvZz4KPGcgZmlsbD0ibm9uZSIgY29sb3I9ImJsYWNrIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIxLjAwIiBzdHJva2UtbGluZWNhcD0iYnV0dCIgc3Ryb2tlLWxpbmVqb2luPSJtaXRlciI+CjwvZz4KPC9nPgo8L3N2Zz4KCg==" alt="" style="width:50%;" class="C"></p>
+<h5 id="-4" class="r-stretch"></h5>
+<h4 id="外部ファイルを介しコードチャンクの結果を表示">外部ファイルを介しコードチャンクの結果を表示 </h4>
+</section><section vertical="true" lineno="162" class="slide " data-source-line="162" data-h="5" data-v="1"><h2 id="gnuplot-1">gnuplot </h2>
+<pre data-role="codeBlock" data-info="markdown" class="language-markdown markdown"><code><span class="token code"><span class="token punctuation">```</span><span class="token code-language">tcl {cmd=gnuplot}</span>
+<span class="token code-block language-tcl"><span class="token keyword keyword-set">set</span> <span class="token variable">term</span> svg size 600, 480 dynamic fontscale 2
+<span class="token keyword keyword-set">set</span> <span class="token variable">output</span> <span class="token string">"gnuplot.svg"</span>
+<span class="token keyword keyword-unset">unset</span> key
+<span class="token keyword keyword-set">set</span> <span class="token variable">tic</span> out nomirror
+plot sin<span class="token punctuation">(</span>x<span class="token punctuation">)</span></span>
+<span class="token punctuation">```</span></span>
+</code></pre><ul>
+<li>SVG 出力の size を dynamic にすると後で大きさの指定が可能</li>
+</ul>
+<h5 id="-5" class="H"></h5>
+<pre data-role="codeBlock" data-info="markdown" class="language-markdown markdown"><code>![](gnuplot.svg){ style="width:50%;" .C }
+</code></pre><ul>
+<li>出力結果の SVG ファイルを読み込み、幅と中央揃えを指定</li>
+</ul>
+</section></section><section><section lineno="181" class="slide " data-source-line="181" data-h="6" data-v="0"><h2 id="pikchr">pikchr </h2>
+<p><a href="https://pikchr.org/">pikchr</a> では非定型の作図が可能</p>
+<h5 id="配置を指定した例" class="c h">配置を指定した例 </h5>
+<div class="code-chunk" data-id="code-chunk-id-1" data-cmd="env"><div class="input-div"><pre data-role="codeBlock" data-info="tcl {code_chunk_offset=1, cmd=env args=[pikfit -A N -o pikchr] .hide}" class="language-tcl tcl hide"><code>box <span class="token string">"コード"</span> <span class="token string">"ブロック"</span>
+
+L0: line 50<span class="token operator">%</span>
+arrow up 75<span class="token operator">%</span> then right 50<span class="token operator">%</span>
+box rad 0.1 <span class="token string">"Mermaid"</span>
+arrow from L0.e down 75<span class="token operator">%</span> then right 50<span class="token operator">%</span>
+box rad 0.1 <span class="token string">"PlantUML"</span>
+
+move from L0.e right 300<span class="token operator">%</span>
+box <span class="token string">"コード"</span> <span class="token string">"チャンク"</span>
+
+L1: line 50<span class="token operator">%</span>
+arrow up 75<span class="token operator">%</span> then right 50<span class="token operator">%</span>
+box rad 0.1 <span class="token string">"gnuplot"</span>
+arrow from L1.e down then right
+ellipse  <span class="token string">"pikfit"</span>
+
+L2: line 50<span class="token operator">%</span>
+arrow up 75<span class="token operator">%</span> then right 50<span class="token operator">%</span>
+box rad 0.1 <span class="token string">"pikchr"</span>
+arrow from L2.e down 75<span class="token operator">%</span> then right 50<span class="token operator">%</span>
+box rad 0.1 <span class="token string">"dpic"</span>
+</code></pre><div class="code-chunk-btn-group"><div class="run-btn btn btn-xs btn-primary"><span>▶︎</span></div><div class="run-all-btn btn btn-xs btn-primary">all</div></div><div class="status">running...</div></div><div class="output-div"></div></div><p><img src="data:image/svg+xml;charset=utf-8;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHN0eWxlPSdmb250LXNpemU6aW5pdGlhbDsnIGNsYXNzPSJwaWtjaHIiIHZpZXdCb3g9IjAgMCA4NjguMzIgMjU2LjMyIiBkYXRhLXBpa2Noci1kYXRlPSIyMDI2MDEwMjAxMjY1MyI+CjxwYXRoIGQ9Ik0yLjE2LDEyOC4xNkwxMTAuMTYsMTI4LjE2TDExMC4xNiw1Ni4xNkwyLjE2LDU2LjE2WiIgIHN0eWxlPSJmaWxsOm5vbmU7c3Ryb2tlLXdpZHRoOjIuMTY7c3Ryb2tlOnJnYigwLDAsMCk7IiAvPgo8dGV4dCB4PSI1Ni4xNiIgeT0iODIuMDgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9InJnYigwLDAsMCkiIGRvbWluYW50LWJhc2VsaW5lPSJjZW50cmFsIj7jgrPjg7zjg4k8L3RleHQ+Cjx0ZXh0IHg9IjU2LjE2IiB5PSIxMDIuMjQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9InJnYigwLDAsMCkiIGRvbWluYW50LWJhc2VsaW5lPSJjZW50cmFsIj7jg5bjg63jg4Pjgq88L3RleHQ+CjxwYXRoIGQ9Ik0xMTAuMTYsOTIuMTZMMTQ2LjE2LDkyLjE2IiAgc3R5bGU9ImZpbGw6bm9uZTtzdHJva2Utd2lkdGg6Mi4xNjtzdHJva2U6cmdiKDAsMCwwKTsiIC8+Cjxwb2x5Z29uIHBvaW50cz0iMTgyLjE2LDM4LjE2IDE3MC42NCw0Mi40OCAxNzAuNjQsMzMuODQiIHN0eWxlPSJmaWxsOnJnYigwLDAsMCkiLz4KPHBhdGggZD0iTTE0Ni4xNiw5Mi4xNkwxNDYuMTYsMzguMTZMMTc2LjQsMzguMTYiICBzdHlsZT0iZmlsbDpub25lO3N0cm9rZS13aWR0aDoyLjE2O3N0cm9rZS1saW5lam9pbjpyb3VuZDtzdHJva2U6cmdiKDAsMCwwKTsiIC8+CjxwYXRoIGQ9Ik0xOTYuNTYsNzQuMTZMMjc1Ljc2LDc0LjE2QTE0LjQgMTQuNCAwIDAgMCAyOTAuMTYgNTkuNzZMMjkwLjE2LDE2LjU2QTE0LjQgMTQuNCAwIDAgMCAyNzUuNzYgMi4xNkwxOTYuNTYsMi4xNkExNC40IDE0LjQgMCAwIDAgMTgyLjE2IDE2LjU2TDE4Mi4xNiw1OS43NkExNC40IDE0LjQgMCAwIDAgMTk2LjU2IDc0LjE2WiIgIHN0eWxlPSJmaWxsOm5vbmU7c3Ryb2tlLXdpZHRoOjIuMTY7c3Ryb2tlOnJnYigwLDAsMCk7IiAvPgo8dGV4dCB4PSIyMzYuMTYiIHk9IjM4LjE2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSJyZ2IoMCwwLDApIiBkb21pbmFudC1iYXNlbGluZT0iY2VudHJhbCI+TWVybWFpZDwvdGV4dD4KPHBvbHlnb24gcG9pbnRzPSIxODIuMTYsMTQ2LjE2IDE3MC42NCwxNTAuNDggMTcwLjY0LDE0MS44NCIgc3R5bGU9ImZpbGw6cmdiKDAsMCwwKSIvPgo8cGF0aCBkPSJNMTQ2LjE2LDkyLjE2TDE0Ni4xNiwxNDYuMTZMMTc2LjQsMTQ2LjE2IiAgc3R5bGU9ImZpbGw6bm9uZTtzdHJva2Utd2lkdGg6Mi4xNjtzdHJva2UtbGluZWpvaW46cm91bmQ7c3Ryb2tlOnJnYigwLDAsMCk7IiAvPgo8cGF0aCBkPSJNMTk2LjU2LDE4Mi4xNkwyNzUuNzYsMTgyLjE2QTE0LjQgMTQuNCAwIDAgMCAyOTAuMTYgMTY3Ljc2TDI5MC4xNiwxMjQuNTZBMTQuNCAxNC40IDAgMCAwIDI3NS43NiAxMTAuMTZMMTk2LjU2LDExMC4xNkExNC40IDE0LjQgMCAwIDAgMTgyLjE2IDEyNC41NkwxODIuMTYsMTY3Ljc2QTE0LjQgMTQuNCAwIDAgMCAxOTYuNTYgMTgyLjE2WiIgIHN0eWxlPSJmaWxsOm5vbmU7c3Ryb2tlLXdpZHRoOjIuMTY7c3Ryb2tlOnJnYigwLDAsMCk7IiAvPgo8dGV4dCB4PSIyMzYuMTYiIHk9IjE0Ni4xNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0icmdiKDAsMCwwKSIgZG9taW5hbnQtYmFzZWxpbmU9ImNlbnRyYWwiPlBsYW50VU1MPC90ZXh0Pgo8cGF0aCBkPSJNMzYyLjE2LDEyOC4xNkw0NzAuMTYsMTI4LjE2TDQ3MC4xNiw1Ni4xNkwzNjIuMTYsNTYuMTZaIiAgc3R5bGU9ImZpbGw6bm9uZTtzdHJva2Utd2lkdGg6Mi4xNjtzdHJva2U6cmdiKDAsMCwwKTsiIC8+Cjx0ZXh0IHg9IjQxNi4xNiIgeT0iODIuMDgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9InJnYigwLDAsMCkiIGRvbWluYW50LWJhc2VsaW5lPSJjZW50cmFsIj7jgrPjg7zjg4k8L3RleHQ+Cjx0ZXh0IHg9IjQxNi4xNiIgeT0iMTAyLjI0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSJyZ2IoMCwwLDApIiBkb21pbmFudC1iYXNlbGluZT0iY2VudHJhbCI+44OB44Oj44Oz44KvPC90ZXh0Pgo8cGF0aCBkPSJNNDcwLjE2LDkyLjE2TDUwNi4xNiw5Mi4xNiIgIHN0eWxlPSJmaWxsOm5vbmU7c3Ryb2tlLXdpZHRoOjIuMTY7c3Ryb2tlOnJnYigwLDAsMCk7IiAvPgo8cG9seWdvbiBwb2ludHM9IjU0Mi4xNiwzOC4xNiA1MzAuNjQsNDIuNDggNTMwLjY0LDMzLjg0IiBzdHlsZT0iZmlsbDpyZ2IoMCwwLDApIi8+CjxwYXRoIGQ9Ik01MDYuMTYsOTIuMTZMNTA2LjE2LDM4LjE2TDUzNi40LDM4LjE2IiAgc3R5bGU9ImZpbGw6bm9uZTtzdHJva2Utd2lkdGg6Mi4xNjtzdHJva2UtbGluZWpvaW46cm91bmQ7c3Ryb2tlOnJnYigwLDAsMCk7IiAvPgo8cGF0aCBkPSJNNTU2LjU2LDc0LjE2TDYzNS43Niw3NC4xNkExNC40IDE0LjQgMCAwIDAgNjUwLjE2IDU5Ljc2TDY1MC4xNiwxNi41NkExNC40IDE0LjQgMCAwIDAgNjM1Ljc2IDIuMTZMNTU2LjU2LDIuMTZBMTQuNCAxNC40IDAgMCAwIDU0Mi4xNiAxNi41Nkw1NDIuMTYsNTkuNzZBMTQuNCAxNC40IDAgMCAwIDU1Ni41NiA3NC4xNloiICBzdHlsZT0iZmlsbDpub25lO3N0cm9rZS13aWR0aDoyLjE2O3N0cm9rZTpyZ2IoMCwwLDApOyIgLz4KPHRleHQgeD0iNTk2LjE2IiB5PSIzOC4xNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0icmdiKDAsMCwwKSIgZG9taW5hbnQtYmFzZWxpbmU9ImNlbnRyYWwiPmdudXBsb3Q8L3RleHQ+Cjxwb2x5Z29uIHBvaW50cz0iNTc4LjE2LDE2NC4xNiA1NjYuNjQsMTY4LjQ4IDU2Ni42NCwxNTkuODQiIHN0eWxlPSJmaWxsOnJnYigwLDAsMCkiLz4KPHBhdGggZD0iTTUwNi4xNiw5Mi4xNkw1MDYuMTYsMTY0LjE2TDU3Mi40LDE2NC4xNiIgIHN0eWxlPSJmaWxsOm5vbmU7c3Ryb2tlLXdpZHRoOjIuMTY7c3Ryb2tlLWxpbmVqb2luOnJvdW5kO3N0cm9rZTpyZ2IoMCwwLDApOyIgLz4KPGVsbGlwc2UgY3g9IjYzMi4xNiIgY3k9IjE2NC4xNiIgcng9IjU0IiByeT0iMzYiICBzdHlsZT0iZmlsbDpub25lO3N0cm9rZS13aWR0aDoyLjE2O3N0cm9rZTpyZ2IoMCwwLDApOyIgLz4KPHRleHQgeD0iNjMyLjE2IiB5PSIxNjQuMTYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9InJnYigwLDAsMCkiIGRvbWluYW50LWJhc2VsaW5lPSJjZW50cmFsIj5waWtmaXQ8L3RleHQ+CjxwYXRoIGQ9Ik02ODYuMTYsMTY0LjE2TDcyMi4xNiwxNjQuMTYiICBzdHlsZT0iZmlsbDpub25lO3N0cm9rZS13aWR0aDoyLjE2O3N0cm9rZTpyZ2IoMCwwLDApOyIgLz4KPHBvbHlnb24gcG9pbnRzPSI3NTguMTYsMTEwLjE2IDc0Ni42NCwxMTQuNDggNzQ2LjY0LDEwNS44NCIgc3R5bGU9ImZpbGw6cmdiKDAsMCwwKSIvPgo8cGF0aCBkPSJNNzIyLjE2LDE2NC4xNkw3MjIuMTYsMTEwLjE2TDc1Mi40LDExMC4xNiIgIHN0eWxlPSJmaWxsOm5vbmU7c3Ryb2tlLXdpZHRoOjIuMTY7c3Ryb2tlLWxpbmVqb2luOnJvdW5kO3N0cm9rZTpyZ2IoMCwwLDApOyIgLz4KPHBhdGggZD0iTTc3Mi41NiwxNDYuMTZMODUxLjc2LDE0Ni4xNkExNC40IDE0LjQgMCAwIDAgODY2LjE2IDEzMS43Nkw4NjYuMTYsODguNTZBMTQuNCAxNC40IDAgMCAwIDg1MS43NiA3NC4xNkw3NzIuNTYsNzQuMTZBMTQuNCAxNC40IDAgMCAwIDc1OC4xNiA4OC41Nkw3NTguMTYsMTMxLjc2QTE0LjQgMTQuNCAwIDAgMCA3NzIuNTYgMTQ2LjE2WiIgIHN0eWxlPSJmaWxsOm5vbmU7c3Ryb2tlLXdpZHRoOjIuMTY7c3Ryb2tlOnJnYigwLDAsMCk7IiAvPgo8dGV4dCB4PSI4MTIuMTYiIHk9IjExMC4xNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0icmdiKDAsMCwwKSIgZG9taW5hbnQtYmFzZWxpbmU9ImNlbnRyYWwiPnBpa2NocjwvdGV4dD4KPHBvbHlnb24gcG9pbnRzPSI3NTguMTYsMjE4LjE2IDc0Ni42NCwyMjIuNDggNzQ2LjY0LDIxMy44NCIgc3R5bGU9ImZpbGw6cmdiKDAsMCwwKSIvPgo8cGF0aCBkPSJNNzIyLjE2LDE2NC4xNkw3MjIuMTYsMjE4LjE2TDc1Mi40LDIxOC4xNiIgIHN0eWxlPSJmaWxsOm5vbmU7c3Ryb2tlLXdpZHRoOjIuMTY7c3Ryb2tlLWxpbmVqb2luOnJvdW5kO3N0cm9rZTpyZ2IoMCwwLDApOyIgLz4KPHBhdGggZD0iTTc3Mi41NiwyNTQuMTZMODUxLjc2LDI1NC4xNkExNC40IDE0LjQgMCAwIDAgODY2LjE2IDIzOS43Nkw4NjYuMTYsMTk2LjU2QTE0LjQgMTQuNCAwIDAgMCA4NTEuNzYgMTgyLjE2TDc3Mi41NiwxODIuMTZBMTQuNCAxNC40IDAgMCAwIDc1OC4xNiAxOTYuNTZMNzU4LjE2LDIzOS43NkExNC40IDE0LjQgMCAwIDAgNzcyLjU2IDI1NC4xNloiICBzdHlsZT0iZmlsbDpub25lO3N0cm9rZS13aWR0aDoyLjE2O3N0cm9rZTpyZ2IoMCwwLDApOyIgLz4KPHRleHQgeD0iODEyLjE2IiB5PSIyMTguMTYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9InJnYigwLDAsMCkiIGRvbWluYW50LWJhc2VsaW5lPSJjZW50cmFsIj5kcGljPC90ZXh0Pgo8L3N2Zz4KCg==" alt="" style="width:90%;" class="C"></p>
+<h5 id="-6" class="r-stretch"></h5>
+<h4 id="ラッパーで標準出力をファイルに出力して取り込み">ラッパーで標準出力をファイルに出力して取り込み </h4>
+</section><section vertical="true" lineno="217" class="slide " data-source-line="217" data-h="6" data-v="1"><h2 id="pikchr-1">Pikchr </h2>
+<pre data-role="codeBlock" data-info="markdown" class="language-markdown markdown"><code><span class="token code"><span class="token punctuation">```</span><span class="token code-language">tcl {cmd=env args=[pikfit -o pikchr] .hide}</span>
+<span class="token code-block language-tcl">B0: box <span class="token string">"コード"</span> <span class="token string">"ブロック"</span>
+
+L0: line 50<span class="token operator">%</span>
+arrow up 75<span class="token operator">%</span> then right 50<span class="token operator">%</span>
+box <span class="token string">"Mermaid"</span>
+arrow from L0.e down 75<span class="token operator">%</span> then right 50<span class="token operator">%</span>
+box <span class="token string">"PlantUML"</span>
+
+move from B0.e right 400<span class="token operator">%</span>
+B1: box <span class="token string">"コード"</span> <span class="token string">"チャンク"</span>
+
+L1: line from B1.e right 50<span class="token operator">%</span>
+arrow up 75<span class="token operator">%</span> then right 50<span class="token operator">%</span>
+box <span class="token string">"gnuplot"</span>
+arrow from L1.e down then right
+box <span class="token string">"pikfit"</span>
+
+L2: line 50<span class="token operator">%</span>
+arrow up 75<span class="token operator">%</span> then right 50<span class="token operator">%</span>
+box <span class="token string">"pikchr"</span>
+arrow from L2.e down 75<span class="token operator">%</span> then right 50<span class="token operator">%</span>
+box <span class="token string">"dpic"</span></span>
+<span class="token punctuation">```</span></span>
+</code></pre><ul>
+<li>pikchr を <a href="">pikfit</a> でラップし出力を SVG ファイルに保存</li>
+</ul>
+<h5 id="-7" class="H"></h5>
+<pre data-role="codeBlock" data-info="markdown" class="language-markdown markdown"><code>![](pikchr.svg){style="width:80%;" .C}
+</code></pre><ul>
+<li>出力結果の SVG ファイルを読み込み、幅と中央揃えを指定</li>
+</ul>
+</section></section><section lineno="252" class="slide " data-source-line="252" data-h="7" data-v="0"><h2 id="まとめ">まとめ </h2>
+<h3 id="コードで図を描きマークダウンと一緒に管理-1">・コードで図を描きマークダウンと一緒に管理 </h3>
+<h3 id="コードブロックによる様々な作図">・コードブロックによる様々な作図 </h3>
+<p>Mermaid ではフロントマターの viewDistance の設定が必要</p>
+<h3 id="コードチャンクでは外部ファイルを介し図を取り込み">・コードチャンクでは外部ファイルを介し図を取り込み </h3>
+<p>標準出力だけに対応するコマンドではラッパーでファイルに出力</p>
+</section><section data-background-image="" data-background-color="lightgray" data-visibility="uncounted" lineno="261" class="slide " data-source-line="261" data-h="8" data-v="0"></section><section lineno="263" class="slide " data-source-line="263" data-h="9" data-v="0"><h2 id="雑記">雑記 </h2>
+<ul>
+<li>コードチャンクは他の（reveal.js ではない）マークダウンファイルでの動作確認を推奨<br>
+reveal.js ではエラーメッセージを確認できない</li>
+</ul>
+<h5 id="-8" class="H"></h5>
+<ul>
+<li>コードチャンクを .hide で隠せば Shift + Enter で実行可能<br>
+<a href="https://github.com/shd101wyy/vscode-markdown-preview-enhanced/issues/1893">MPE の不具合</a>のため <code>Run Code Chunk</code> では hide オプションを指定したコードチャンクを Shift + Enter で実行できない</li>
+</ul>
+</section>
+      </div>
+    </div>
+    
+      </div>
+      
+      
+    
+    
+      <script>
+        Reveal.initialize({"margin":0.1,"width":960,"height":660,"center":false,"transition":"none","backgroundTransition":"none","viewDistance":20,"dependencies":[]})
+      </script>
+      
+    <script type="module">
+// TODO: If ZenUML gets integrated into mermaid in the future,
+//      we can remove the following lines.
+
+
+var MERMAID_CONFIG = ({"startOnLoad":false});
+if (typeof MERMAID_CONFIG !== 'undefined') {
+  MERMAID_CONFIG.startOnLoad = false
+  MERMAID_CONFIG.cloneCssStyles = false
+  MERMAID_CONFIG.theme = "default"
+}
+
+mermaid.initialize(MERMAID_CONFIG || {})
+if (typeof(window['Reveal']) !== 'undefined') {
+  function mermaidRevealHelper(event) {
+    var currentSlide = event.currentSlide
+    var diagrams = currentSlide.querySelectorAll('.mermaid')
+    for (var i = 0; i < diagrams.length; i++) {
+      var diagram = diagrams[i]
+      if (!diagram.hasAttribute('data-processed')) {
+        mermaid.init(null, diagram, ()=> {
+          Reveal.slide(event.indexh, event.indexv)
+        })
+      }
+    }
+  }
+  Reveal.addEventListener('slidetransitionend', mermaidRevealHelper)
+  Reveal.addEventListener('ready', mermaidRevealHelper)
+  await mermaid.run({
+    nodes: document.querySelectorAll('.mermaid')
+  })
+} else {
+  await mermaid.run({
+    nodes: document.querySelectorAll('.mermaid')
+  })
+}
+</script>
+    
+    
+    
+  
+    </body></html>
